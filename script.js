@@ -1,51 +1,69 @@
-
-/* =========================================
-   LANGUAGE SWITCHER
-========================================= */
-
 function setLanguage(language) {
-    const selectedLanguage = language === "ar" ? "ar" : "fr";
+
+    const selectedLanguage = ["fr", "ar", "es"].includes(language)
+        ? language
+        : "fr";
+
     localStorage.setItem("siteLanguage", selectedLanguage);
+
     document.querySelectorAll("[data-fr][data-ar]").forEach(function (element) {
-        const translatedText = element.getAttribute(
-            selectedLanguage === "ar" ? "data-ar" : "data-fr"
-        );
+
+        const translatedText =
+            element.getAttribute("data-" + selectedLanguage) ||
+            element.getAttribute("data-fr");
 
         if (translatedText !== null && element.children.length === 0) {
             element.textContent = translatedText;
         }
+
     });
 
     document.documentElement.lang = selectedLanguage;
-    document.documentElement.dir = selectedLanguage === "ar" ? "rtl" : "ltr";
-const isFormationPage = window.location.pathname
-    .toLowerCase()
-    .endsWith("formation-insertion.html");
+    document.documentElement.dir =
+        selectedLanguage === "ar" ? "rtl" : "ltr";
 
-if (isFormationPage) {
-    document.title = language === "ar"
-        ? "التكوين والإدماج | جمعية جسر النجاح"
-        : "Formation & Insertion | Association Pont du Succès";
-} else {
-    document.title = language === "ar"
-        ? "جمعية جسر النجاح | تطوان"
-        : "Association Pont du Succès | Tétouan";
-}
+    const isFormationPage = window.location.pathname
+        .toLowerCase()
+        .endsWith("formation-insertion.html");
+
+    if (selectedLanguage === "ar") {
+        document.title = isFormationPage
+            ? "التكوين والإدماج | جمعية جسر النجاح"
+            : "جمعية جسر النجاح | تطوان";
+
+    } else if (selectedLanguage === "es") {
+        document.title = isFormationPage
+            ? "Formación e Inserción | Asociación Puente del Éxito"
+            : "Asociación Puente del Éxito | Tetuán";
+
+    } else {
+        document.title = isFormationPage
+            ? "Formation & Insertion | Association Pont du Succès"
+            : "Association Pont du Succès | Tétouan";
+    }
+
     updateActualiteMoreButtons();
 }
-
 
 /* =========================================
    ACTUALITES - TRADUCTION DES BOUTONS
 ========================================= */
 
-
 function updateActualiteMoreButtons() {
     const language = document.documentElement.lang || "fr";
-    const moreText = language === "ar" ? "اقرأ المزيد" : "Lire la suite";
+
+    let moreText;
+
+    if (language === "ar") {
+        moreText = "اقرأ المزيد";
+    } else if (language === "es") {
+        moreText = "Leer más";
+    } else {
+        moreText = "Lire la suite";
+    }
 
     document.querySelectorAll(
-        ".actualite-more-btn, .e2c-more-btn, .partenariat-more-btn, .oim-more-btn"
+        ".actualite-more-btn, .e2c-more-btn, .partenariat-more-btn, .oim-more-btn, .coordination-more-btn"
     ).forEach(function (button) {
         button.textContent = moreText;
     });
@@ -798,5 +816,13 @@ document.addEventListener("DOMContentLoaded", function () {
         coordinationModal.setAttribute("aria-hidden", "true");
         document.body.style.overflow = "";
     }
+    document.addEventListener("keydown", function (event) {
+    if (
+        event.key === "Escape" &&
+        coordinationModal.classList.contains("active")
+    ) {
+        closeCoordinationModal();
+    }
+});
 
 });

@@ -11,152 +11,175 @@
 </head>
 <body>
     <header>
-        <div class="logo-container">
-            <img src="images/logo.png" alt="Logo Association Pont du Succès"> 
-        
-            <h1>
-                <span class="association-name"
-                      data-fr="Association Pont du Succès"
-                      data-ar="جمعية جسر النجاح">
-                    Association Pont du Succès
-                </span>
+    <div class="logo-container">
+        <img src="images/logo.png" alt="Logo Asociación Puente del Éxito">
+
+        <h1>
+            <span class="association-name"
+                  data-fr="Association Pont du Succès"
+                  data-ar="جمعية جسر النجاح"
+                  data-es="Asociación Puente del Éxito">
+                Association Pont du Succès
+            </span>
+
+            <span class="association-subtitle"
+                  data-fr="Pour l'Éducation et le Développement Durable"
+                  data-ar="للتربية والتنمية المستدامة"
+                  data-es="Por la Educación y el Desarrollo Sostenible">
+                Pour l'Éducation et le Développement Durable
+            </span>
+        </h1>
+    </div>
+
+    <nav>
+        <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+        <a href="#accueil"
+           data-fr="Accueil"
+           data-ar="الرئيسية"
+           data-es="Inicio">Accueil</a>
+
+        <a href="#association"
+           data-fr="Notre association"
+           data-ar="جمعيتنا"
+           data-es="Nuestra asociación">
+            Notre association
+        </a>
+
+        <a href="#activites"
+           data-fr="Nos activités"
+           data-ar="أنشطتنا"
+           data-es="Nuestras actividades">
+            Nos activités
+        </a>
+
+        <a href="#projets"
+           data-fr="Nos projets"
+           data-ar="مشاريعنا"
+           data-es="Nuestros proyectos">
+            Nos projets
+        </a>
+
+        <a href="#actualites"
+           data-fr="Actualités"
+           data-ar="أخبارنا"
+           data-es="Noticias">
+            Actualités
+        </a>
             
-                <span class="association-subtitle"
-                      data-fr="Pour l'Éducation et le Développement Durable"
-                      data-ar="للتربية والتنمية المستدامة">
-                    Pour l'Éducation et le Développement Durable
-                </span>
-            </h1>
-        
-        </div>
-        <nav>
-            <button class="menu-toggle" onclick="toggleMenu()">☰</button>
-            <a
-            href="#accueil" data-fr="Accueil" data-ar="الرئيسية">Accueil</a>
-            <a href="#association" data-fr="Notre association" data-ar="جمعيتنا">
-                Notre association
-            </a>
-            
-            <a href="#activites" data-fr="Nos activités" data-ar="أنشطتنا">
-                Nos activités
-            </a>
-            
-            <a href="#projets" data-fr="Nos projets" data-ar="مشاريعنا">
-                Nos projets
-            </a>
-            <a href="#actualites"
-   data-fr="Actualités"
-   data-ar="أخبارنا">
-    Actualités
+            <a href="#valeurs"
+   data-fr="Nos valeurs"
+   data-ar="قيمنا"
+   data-es="Nuestros valores">
+    Nos valeurs
 </a>
-            
-            <a href="#valeurs" data-fr="Nos valeurs" data-ar="قيمنا">
-                Nos valeurs
-            </a>
-            
-            <a href="#contact" data-fr="Contact" data-ar="اتصل بنا">
-                Contact
-            </a>
-        
-            <div class="language-switcher">
-                <button onclick="setLanguage('fr')">FR</button>
-                <button onclick="setLanguage('ar')">العربية</button>
-            </div>
-        </nav>
-    </header>
+
+<a href="#contact"
+   data-fr="Contact"
+   data-ar="اتصل بنا"
+   data-es="Contacto">
+    Contact
+</a>
+
+<div class="language-switcher">
+    <button type="button" onclick="setLanguage('fr')">FR</button>
+    <button type="button" onclick="setLanguage('ar')">العربية</button>
+    <button type="button" onclick="setLanguage('es')">ES</button>
+</div>
+</nav>
+</header>
 
     <main>
     
-        <section id="accueil">
+       <section id="accueil">
 
-            <div class="hero-slides">
-        
-                <div class="hero-slide active"
-                     style="background-image: url('images/photo\ 1.jpeg');"></div>
-        
-                <div class="hero-slide"
-                     style="background-image: url('images/photo\ 2.jpeg');"></div>
-        
-                <div class="hero-slide"
-                     style="background-image: url('images/photo\ 3.jpeg');"></div>
-                     
-                 <div class="hero-slide"
-     style="background-image: url('images/oim-visite-1.jpeg');"></div>    
-        
-                <!-- سهم اليسار -->
-                <button class="slider-arrow slider-prev"
-                        type="button"
-                        aria-label="Image précédente">
-                    ❮
-                </button>
-        
-                <!-- سهم اليمين -->
-                <button class="slider-arrow slider-next"
-                        type="button"
-                        aria-label="Image suivante">
-                    ❯
-                </button>
-        
-                <!-- نقاط السلايدر -->
-                <div class="slider-dots">
-        
-                    <button class="slider-dot active"
-                            type="button"
-                            aria-label="Image 1"></button>
-        
-                    <button class="slider-dot"
-                            type="button"
-                            aria-label="Image 2"></button>
-        
-                    <button class="slider-dot"
-                            type="button"
-                            aria-label="Image 3"></button>
+    <div class="hero-slides">
 
-                    <button class="slider-dot"
-        type="button"
-        aria-label="Image 4"></button>
-        
-                </div>
-        
-            </div>
-        
-            <!-- محتوى الواجهة -->
-            <div class="hero-content">
-        
-                <h2
-                    data-fr="Construisons ensemble un avenir meilleur"
-                    data-ar="نبني معًا مستقبلًا أفضل">
-                    Construisons ensemble un avenir meilleur
-                </h2>
-        
-                <p
-                    data-fr="L’éducation, l’inclusion sociale et économique, la solidarité et le développement durable au service de notre société."
-                    data-ar="التعليم، الإدماج الاجتماعي والاقتصادي، التضامن والتنمية المستدامة في خدمة مجتمعنا.">
-                    L’éducation, l’inclusion sociale et économique, la solidarité et le développement durable au service de notre société.
-                    au service de notre communauté.
-                </p>
-        
-                <div class="hero-buttons">
-        
-                    <a href="#association"
-                       class="btn-primary"
-                       data-fr="Découvrir l'association"
-                       data-ar="اكتشف جمعيتنا">
-                        Découvrir l'association
-                    </a>
-        
-                    <a href="#activites"
-                       class="btn-secondary"
-                       data-fr="Nos activités"
-                       data-ar="أنشطتنا">
-                        Nos activités
-                    </a>
-        
-                </div>
-        
-            </div>
-        
-        </section>
+        <div class="hero-slide active"
+             style="background-image: url('images/photo\ 1.jpeg');"></div>
+
+        <div class="hero-slide"
+             style="background-image: url('images/photo\ 2.jpeg');"></div>
+
+        <div class="hero-slide"
+             style="background-image: url('images/photo\ 3.jpeg');"></div>
+
+        <div class="hero-slide"
+             style="background-image: url('images/oim-visite-1.jpeg');"></div>
+
+        <button class="slider-arrow slider-prev"
+                type="button"
+                aria-label="Imagen anterior">
+            ❮
+        </button>
+
+        <button class="slider-arrow slider-next"
+                type="button"
+                aria-label="Imagen siguiente">
+            ❯
+        </button>
+
+        <div class="slider-dots">
+
+            <button class="slider-dot active"
+                    type="button"
+                    aria-label="Imagen 1"></button>
+
+            <button class="slider-dot"
+                    type="button"
+                    aria-label="Imagen 2"></button>
+
+            <button class="slider-dot"
+                    type="button"
+                    aria-label="Imagen 3"></button>
+
+            <button class="slider-dot"
+                    type="button"
+                    aria-label="Imagen 4"></button>
+
+        </div>
+
+    </div>
+
+    <div class="hero-content">
+
+        <h2
+            data-fr="Construisons ensemble un avenir meilleur"
+            data-ar="نبني معًا مستقبلًا أفضل"
+            data-es="Construyamos juntos un futuro mejor">
+            Construisons ensemble un avenir meilleur
+        </h2>
+
+        <p
+            data-fr="L’éducation, l’inclusion sociale et économique, la solidarité et le développement durable au service de notre société."
+            data-ar="التعليم، الإدماج الاجتماعي والاقتصادي، التضامن والتنمية المستدامة في خدمة مجتمعنا."
+            data-es="La educación, la inclusión social y económica, la solidaridad y el desarrollo sostenible al servicio de nuestra sociedad.">
+            L’éducation, l’inclusion sociale et économique, la solidarité et le développement durable au service de notre société.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="#association"
+               class="btn-primary"
+               data-fr="Découvrir l'association"
+               data-ar="اكتشف جمعيتنا"
+               data-es="Descubre nuestra asociación">
+                Découvrir l'association
+            </a>
+
+            <a href="#activites"
+               class="btn-secondary"
+               data-fr="Nos activités"
+               data-ar="أنشطتنا"
+               data-es="Nuestras actividades">
+                Nos activités
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
         
 <section id="actualites">
 
@@ -168,7 +191,7 @@
             <div class="actualite-image">
                 <img
                     src="images/actualite-taboula-1.jpeg"
-                    alt="Programme de la Deuxième Chance au Centre Taboula">
+                    alt="Programa de Segunda Oportunidad en el Centro Taboula">
             </div>
 
             <div class="actualite-content">
@@ -176,31 +199,36 @@
                 <div class="actualite-meta">
                     <span class="actualite-date"
                           data-fr="Actualité"
-                          data-ar="خبر">Actualité</span>
+                          data-ar="خبر"
+                          data-es="Noticia">Actualité</span>
 
                     <span class="actualite-saison"
                           data-fr="Saison scolaire 2026/2027"
-                          data-ar="الموسم الدراسي 2026/2027">
+                          data-ar="الموسم الدراسي 2026/2027"
+                          data-es="Curso escolar 2026/2027">
                         Saison scolaire 2026/2027
                     </span>
                 </div>
 
                 <h3
                     data-fr="Lancement du Programme de la Deuxième Chance – Nouvelle Génération au Centre Taboula"
-                    data-ar="انطلاقة برنامج الفرصة الثانية – الجيل الجديد بمركز طبولة">
+                    data-ar="انطلاقة برنامج الفرصة الثانية – الجيل الجديد بمركز طبولة"
+                    data-es="Lanzamiento del Programa de Segunda Oportunidad – Nueva Generación en el Centro Taboula">
                     Lancement du Programme de la Deuxième Chance – Nouvelle Génération au Centre Taboula
                 </h3>
 
                 <p
                     data-fr="L’Association Pont du Succès annonce le lancement du Programme de la Deuxième Chance – Nouvelle Génération au Centre Taboula pour la saison 2026/2027, dans le cadre de ses efforts visant à soutenir l’éducation, l’insertion et l’accompagnement des jeunes."
-                    data-ar="تعلن جمعية جسر النجاح عن انطلاقة برنامج الفرصة الثانية – الجيل الجديد بمركز طبولة للموسم الدراسي 2026/2027، في إطار جهودها الرامية إلى دعم التعليم والإدماج ومواكبة الشباب.">
+                    data-ar="تعلن جمعية جسر النجاح عن انطلاقة برنامج الفرصة الثانية – الجيل الجديد بمركز طبولة للموسم الدراسي 2026/2027، في إطار جهودها الرامية إلى دعم التعليم والإدماج ومواكبة الشباب."
+                    data-es="La Asociación Puente del Éxito anuncia el lanzamiento del Programa de Segunda Oportunidad – Nueva Generación en el Centro Taboula para el curso escolar 2026/2027, como parte de sus esfuerzos por apoyar la educación, la integración y el acompañamiento de los jóvenes.">
                     L’Association Pont du Succès annonce le lancement du Programme de la Deuxième Chance – Nouvelle Génération au Centre Taboula pour la saison 2026/2027, dans le cadre de ses efforts visant à soutenir l’éducation, l’insertion et l’accompagnement des jeunes.
                 </p>
 
                 <div class="actualite-more-content">
                     <p
                         data-fr="Mis en œuvre en coordination avec la Direction provinciale, ce programme offre aux jeunes une nouvelle chance d’apprentissage, de formation et d’accompagnement. Il vise à développer leurs compétences, renforcer leur autonomie et favoriser leur insertion sociale et professionnelle, en leur ouvrant de nouvelles perspectives pour construire leur avenir."
-                        data-ar="يهدف هذا البرنامج، المنفذ بتنسيق مع المديرية الإقليمية، إلى منح الشباب فرصة جديدة للتعلم والتكوين والمواكبة، بما يسهم في تنمية مهاراتهم وتعزيز استقلاليتهم وتحقيق اندماجهم الاجتماعي والمهني، وفتح آفاق جديدة لبناء مستقبلهم.">
+                        data-ar="يهدف هذا البرنامج، المنفذ بتنسيق مع المديرية الإقليمية، إلى منح الشباب فرصة جديدة للتعلم والتكوين والمواكبة، بما يسهم في تنمية مهاراتهم وتعزيز استقلاليتهم وتحقيق اندماجهم الاجتماعي والمهني، وفتح آفاق جديدة لبناء مستقبلهم."
+                        data-es="Este programa, desarrollado en coordinación con la Dirección Provincial, ofrece a los jóvenes una nueva oportunidad de aprendizaje, formación y acompañamiento. Su objetivo es desarrollar sus competencias, reforzar su autonomía y favorecer su integración social y profesional, abriéndoles nuevas perspectivas para construir su futuro.">
                         Mis en œuvre en coordination avec la Direction provinciale, ce programme offre aux jeunes une nouvelle chance d’apprentissage, de formation et d’accompagnement.
                     </p>
                 </div>
@@ -210,8 +238,10 @@
                     class="actualite-more-btn"
                     data-fr-more="Lire la suite"
                     data-ar-more="اقرأ المزيد"
+                    data-es-more="Leer más"
                     data-fr-less="Réduire"
-                    data-ar-less="إخفاء">
+                    data-ar-less="إخفاء"
+                    data-es-less="Leer menos">
                     Lire la suite
                 </button>
 
@@ -224,7 +254,7 @@
 
     <div class="actualite-image">
         <img src="images/formation-e2c-1.jfif"
-             alt="Atelier de formation E2C_NG à Tanger">
+             alt="Taller de formación E2C_NG en Tánger">
     </div>
 
     <div class="actualite-content">
@@ -232,45 +262,51 @@
         <div class="actualite-meta">
             <span class="actualite-date"
                   data-fr="04-05 Novembre 2026"
-                  data-ar="04 و05 نونبر 2026">
+                  data-ar="04 و05 نونبر 2026"
+                  data-es="04-05 de noviembre de 2026">
                 04 و05 نونبر 2026
             </span>
 
             <span class="actualite-saison"
                   data-fr="Formation"
-                  data-ar="محطة تكوينية">
+                  data-ar="محطة تكوينية"
+                  data-es="Formación">
                 محطة تكوينية
             </span>
         </div>
 
         <h3
             data-fr="Une session de formation pour renforcer la nouvelle vision des Écoles de la Deuxième Chance – Nouvelle Génération (E2C_NG)"
-            data-ar="محطة تكوينية لتعزيز الرؤية الجديدة لمدارس الفرصة الثانية – الجيل الجديد (E2C_NG)">
+            data-ar="محطة تكوينية لتعزيز الرؤية الجديدة لمدارس الفرصة الثانية – الجيل الجديد (E2C_NG)"
+            data-es="Una sesión de formación para reforzar la nueva visión de las Escuelas de Segunda Oportunidad – Nueva Generación (E2C_NG)">
             محطة تكوينية لتعزيز الرؤية الجديدة لمدارس الفرصة الثانية – الجيل الجديد (E2C_NG)
         </h3>
 
         <p
             data-fr="L’Association Pont du Succès pour l’Éducation et le Développement Durable de Tétouan a participé les 04 et 05 novembre 2026 à Tanger à une session de formation consacrée à la nouvelle vision des Écoles de la Deuxième Chance – Nouvelle Génération."
-            data-ar="شاركت جمعية جسر النجاح للتربية والتنمية المستدامة بتطوان يومي 04 و05 نونبر 2026 بمدينة طنجة في محطة تكوينية لتعزيز الرؤية الجديدة لمدارس الفرصة الثانية – الجيل الجديد.">
+            data-ar="شاركت جمعية جسر النجاح للتربية والتنمية المستدامة بتطوان يومي 04 و05 نونبر 2026 بمدينة طنجة في محطة تكوينية لتعزيز الرؤية الجديدة لمدارس الفرصة الثانية – الجيل الجديد."
+            data-es="La Asociación Puente del Éxito para la Educación y el Desarrollo Sostenible de Tetuán participó los días 4 y 5 de noviembre de 2026 en Tánger en una sesión de formación dedicada a la nueva visión de las Escuelas de Segunda Oportunidad – Nueva Generación.">
             شاركت جمعية جسر النجاح للتربية والتنمية المستدامة بتطوان يومي 04 و05 نونبر 2026 بمدينة طنجة في محطة تكوينية لتعزيز الرؤية الجديدة لمدارس الفرصة الثانية – الجيل الجديد.
         </p>
 
- <button type="button" class="e2c-more-btn">
-    Lire la suite
-</button>
+        <button type="button" class="e2c-more-btn">
+            Lire la suite
+        </button>
 
     </div>
 
 </article>
 
 <!-- END ACTUALITE 2 -->
- <!-- ACTUALITE 3 - SIGNATURE DE PARTENARIAT -->
+
+
+<!-- ACTUALITE 3 - SIGNATURE DE PARTENARIAT -->
 
 <article class="actualite-card">
 
     <div class="actualite-image">
         <img src="images/partenariat-cooperation-1.jpeg"
-             alt="Signature de la convention de partenariat">
+             alt="Firma del convenio de colaboración">
     </div>
 
     <div class="actualite-content">
@@ -278,26 +314,30 @@
         <div class="actualite-meta">
             <span class="actualite-date"
                   data-fr="11 Septembre 2026"
-                  data-ar="11 شتنبر 2026">
+                  data-ar="11 شتنبر 2026"
+                  data-es="11 de septiembre de 2026">
                 11 Septembre 2026
             </span>
 
             <span class="actualite-saison"
                   data-fr="Partenariat"
-                  data-ar="اتفاقية شراكة">
+                  data-ar="اتفاقية شراكة"
+                  data-es="Colaboración">
                 Partenariat
             </span>
         </div>
 
         <h3
             data-fr="Signature d’une convention de partenariat pour le lancement du programme de la Deuxième Chance – Nouvelle Génération"
-            data-ar="توقيع اتفاقية شراكة لإحداث وتنزيل برنامج الفرصة الثانية – الجيل الجديد">
+            data-ar="توقيع اتفاقية شراكة لإحداث وتنزيل برنامج الفرصة الثانية – الجيل الجديد"
+            data-es="Firma de un convenio de colaboración para poner en marcha el Programa de Segunda Oportunidad – Nueva Generación">
             Signature d’une convention de partenariat pour le lancement du programme de la Deuxième Chance – Nouvelle Génération
         </h3>
 
         <p
             data-fr="L’Association Pont du Succès pour l’Éducation et le Développement Durable de Tétouan a signé une convention de partenariat avec la Direction provinciale de l’Entraide Nationale pour la mise en place du programme de la Deuxième Chance – Nouvelle Génération au Complexe de Qualification Sociale Taboula."
-            data-ar="وقعت جمعية جسر النجاح للتربية والتنمية المستدامة بتطوان اتفاقية شراكة مع المديرية الإقليمية للتعاون الوطني، من أجل إحداث وتنزيل برنامج الفرصة الثانية – الجيل الجديد بمركب التأهيل الاجتماعي طابولة.">
+            data-ar="وقعت جمعية جسر النجاح للتربية والتنمية المستدامة بتطوان اتفاقية شراكة مع المديرية الإقليمية للتعاون الوطني، من أجل إحداث وتنزيل برنامج الفرصة الثانية – الجيل الجديد بمركب التأهيل الاجتماعي طابولة."
+            data-es="La Asociación Puente del Éxito para la Educación y el Desarrollo Sostenible de Tetuán firmó un convenio de colaboración con la Dirección Provincial de la Entraide Nationale para poner en marcha el Programa de Segunda Oportunidad – Nueva Generación en el Complejo de Cualificación Social Taboula.">
             L’Association Pont du Succès a signé une convention de partenariat avec la Direction provinciale de l’Entraide Nationale.
         </p>
 
@@ -311,15 +351,13 @@
 
 
 
-        <!-- انسخي بطاقة actualite-card كاملة لإضافة خبر جديد -->
-
-<!-- ACTUALITE 4 - VISITE OIM -->
+        <!-- ACTUALITE 4 - VISITE OIM -->
 
 <article class="actualite-card">
 
     <div class="actualite-image">
         <img src="images/oim-visite-1.jpeg"
-             alt="Visite de la délégation de l’OIM au Centre Ahmed Ajzoul">
+             alt="Visita de la delegación de la OIM al Centro Ahmed Ajzoul">
     </div>
 
     <div class="actualite-content">
@@ -327,26 +365,30 @@
         <div class="actualite-meta">
             <span class="actualite-date"
                   data-fr="20 Novembre 2026"
-                  data-ar="20 نونبر 2026">
+                  data-ar="20 نونبر 2026"
+                  data-es="20 de noviembre de 2026">
                 20 Novembre 2026
             </span>
 
             <span class="actualite-saison"
                   data-fr="Visite institutionnelle"
-                  data-ar="زيارة مؤسساتية">
+                  data-ar="زيارة مؤسساتية"
+                  data-es="Visita institucional">
                 Visite institutionnelle
             </span>
         </div>
 
         <h3
             data-fr="Une délégation de l’Organisation internationale pour les migrations (OIM) visite le Centre Ahmed Ajzoul à Tétouan"
-            data-ar="وفد عن المنظمة الدولية للهجرة يزور مركز الفرصة الثانية – الجيل الجديد «أحمد أجزول» بتطوان">
+            data-ar="وفد عن المنظمة الدولية للهجرة يزور مركز الفرصة الثانية – الجيل الجديد «أحمد أجزول» بتطوان"
+            data-es="Una delegación de la Organización Internacional para las Migraciones (OIM) visita el Centro Ahmed Ajzoul en Tetuán">
             Une délégation de l’OIM visite le Centre Ahmed Ajzoul à Tétouan
         </h3>
 
         <p
             data-fr="Le Centre de la Deuxième Chance – Nouvelle Génération Ahmed Ajzoul, géré par l’Association Pont du Succès à Tétouan, a accueilli une délégation de l’Organisation internationale pour les migrations (OIM) au Maroc, dans le cadre du renforcement de la coopération et du partenariat en faveur de l’inclusion éducative, sociale et économique des jeunes."
-            data-ar="استقبل مركز الفرصة الثانية – الجيل الجديد «أحمد أجزول» بحي النسيم بتطوان وفداً عن المنظمة الدولية للهجرة بالمغرب، في إطار تعزيز التعاون والشراكة في مجالات الإدماج التربوي والاجتماعي والاقتصادي للشباب.">
+            data-ar="استقبل مركز الفرصة الثانية – الجيل الجديد «أحمد أجزول» بحي النسيم بتطوان وفداً عن المنظمة الدولية للهجرة بالمغرب، في إطار تعزيز التعاون والشراكة في مجالات الإدماج التربوي والاجتماعي والاقتصادي للشباب."
+            data-es="El Centro de Segunda Oportunidad – Nueva Generación Ahmed Ajzoul, gestionado por la Asociación Puente del Éxito en Tetuán, recibió a una delegación de la Organización Internacional para las Migraciones (OIM) en Marruecos, en el marco del fortalecimiento de la cooperación y la colaboración para promover la inclusión educativa, social y económica de los jóvenes.">
             Le Centre Ahmed Ajzoul a accueilli une délégation de l’OIM au Maroc.
         </p>
 
@@ -367,7 +409,7 @@
 
     <div class="actualite-image">
         <img src="images/coordination-mohamed-abed-1.jpeg"
-             alt="Réunion de coordination au collège Mohamed Abed Aljabri">
+             alt="Reunión de coordinación en el colegio Mohamed Abed Aljabri">
     </div>
 
     <div class="actualite-content">
@@ -375,32 +417,37 @@
         <div class="actualite-meta">
             <span class="actualite-date"
                   data-fr="21 Novembre 2026"
-                  data-ar="21 نونبر 2026">
+                  data-ar="21 نونبر 2026"
+                  data-es="21 de noviembre de 2026">
                 21 Novembre 2026
             </span>
 
             <span class="actualite-saison"
                   data-fr="Coordination de terrain"
-                  data-ar="تنسيق ميداني">
+                  data-ar="تنسيق ميداني"
+                  data-es="Coordinación sobre el terreno">
                 Coordination de terrain
             </span>
         </div>
 
         <h3
             data-fr="Coordination de terrain pour le déploiement du programme de la Deuxième Chance et l’accompagnement de la cellule de veille au collège Mohamed Abed Aljabri à Tétouan"
-            data-ar="تنسيق ميداني لتنزيل برنامج الفرصة الثانية ومواكبة خلية اليقظة بالثانوية الإعدادية محمد عابد الجابري بتطوان">
+            data-ar="تنسيق ميداني لتنزيل برنامج الفرصة الثانية ومواكبة خلية اليقظة بالثانوية الإعدادية محمد عابد الجابري بتطوان"
+            data-es="Coordinación sobre el terreno para implementar el Programa de Segunda Oportunidad y acompañar al equipo de seguimiento del colegio Mohamed Abed Aljabri en Tetuán">
             تنسيق ميداني لتنزيل برنامج الفرصة الثانية ومواكبة خلية اليقظة بالثانوية الإعدادية محمد عابد الجابري بتطوان
         </h3>
 
         <p
             data-fr="Une réunion de coordination s’est tenue le samedi 21 novembre 2026 au collège Mohamed Abed Aljabri à Tétouan, afin d’examiner les modalités de déploiement du programme de la Deuxième Chance – Nouvelle Génération et de renforcer l’accompagnement de la cellule de veille de l’établissement."
-            data-ar="عُقد لقاء تنسيقي يوم السبت 21 نونبر 2026 بالثانوية الإعدادية محمد عابد الجابري بتطوان، لبحث سبل تنزيل برنامج الفرصة الثانية – الجيل الجديد وتعزيز المواكبة الميدانية لخلية اليقظة بالمؤسسة.">
+            data-ar="عُقد لقاء تنسيقي يوم السبت 21 نونبر 2026 بالثانوية الإعدادية محمد عابد الجابري بتطوان، لبحث سبل تنزيل برنامج الفرصة الثانية – الجيل الجديد وتعزيز المواكبة الميدانية لخلية اليقظة بالمؤسسة."
+            data-es="El sábado 21 de noviembre de 2026 se celebró una reunión de coordinación en el colegio Mohamed Abed Aljabri de Tetuán para examinar las modalidades de implementación del Programa de Segunda Oportunidad – Nueva Generación y reforzar el acompañamiento del equipo de seguimiento del centro.">
             عُقد لقاء تنسيقي يوم السبت 21 نونبر 2026 بالثانوية الإعدادية محمد عابد الجابري بتطوان، لبحث سبل تنزيل برنامج الفرصة الثانية – الجيل الجديد وتعزيز المواكبة الميدانية لخلية اليقظة بالمؤسسة.
         </p>
 
         <button type="button" class="coordination-more-btn"
                 data-fr="Lire la suite"
-                data-ar="اقرأ المزيد">
+                data-ar="اقرأ المزيد"
+                data-es="Leer más">
             اقرأ المزيد
         </button>
 
@@ -420,57 +467,55 @@
 
     <div class="actualite-modal-content">
 
-        <!-- Bouton fermer -->
         <button type="button"
                 class="actualite-modal-close"
-                aria-label="Fermer">
+                aria-label="Cerrar">
             &times;
         </button>
 
-        <!-- Titre -->
         <h2
             data-fr="Lancement du programme de la Deuxième Chance au Centre Taboula"
-            data-ar="انطلاق برنامج الفرصة الثانية بمركز طبولة">
+            data-ar="انطلاق برنامج الفرصة الثانية بمركز طبولة"
+            data-es="Lanzamiento del Programa de Segunda Oportunidad en el Centro Taboula">
             انطلاق برنامج الفرصة الثانية بمركز طبولة
         </h2>
 
-        <!-- Galerie photos -->
         <div class="taboula-gallery">
 
             <button type="button"
                     class="taboula-prev"
-                    aria-label="Image précédente">
+                    aria-label="Imagen anterior">
                 &#10094;
             </button>
 
             <img
                 id="taboula-gallery-image"
                 src="images/actualite-taboula-1.jpeg"
-                alt="Activité au Centre Taboula">
+                alt="Actividad en el Centro Taboula">
 
             <button type="button"
                     class="taboula-next"
-                    aria-label="Image suivante">
+                    aria-label="Imagen siguiente">
                 &#10095;
             </button>
 
         </div>
 
-        <!-- Indicateurs des images -->
         <div class="taboula-gallery-dots"></div>
 
-        <!-- Description -->
         <div class="taboula-description">
 
             <p
                 data-fr="Le Centre Taboula accueille le lancement du programme de la Deuxième Chance, une initiative visant à accompagner les jeunes et à leur offrir de nouvelles opportunités éducatives."
-                data-ar="يحتضن مركز طبولة انطلاق برنامج الفرصة الثانية، وهي مبادرة تهدف إلى مواكبة الشباب ومنحهم فرصاً جديدة للتعلم والتأهيل.">
+                data-ar="يحتضن مركز طبولة انطلاق برنامج الفرصة الثانية، وهي مبادرة تهدف إلى مواكبة الشباب ومنحهم فرصاً جديدة للتعلم والتأهيل."
+                data-es="El Centro Taboula acoge el lanzamiento del Programa de Segunda Oportunidad, una iniciativa destinada a acompañar a los jóvenes y ofrecerles nuevas oportunidades educativas.">
                 يحتضن مركز طبولة انطلاق برنامج الفرصة الثانية، وهي مبادرة تهدف إلى مواكبة الشباب ومنحهم فرصاً جديدة للتعلم والتأهيل.
             </p>
 
             <p
                 data-fr="À travers ce programme, les bénéficiaires profitent d'un accompagnement éducatif et d'activités destinées à développer leurs compétences, renforcer leur confiance en eux et faciliter leur intégration sociale et professionnelle."
-                data-ar="ومن خلال هذا البرنامج، يستفيد المشاركون من مواكبة تربوية وأنشطة تهدف إلى تطوير مهاراتهم وتعزيز ثقتهم بأنفسهم وتسهيل اندماجهم الاجتماعي والمهني.">
+                data-ar="ومن خلال هذا البرنامج، يستفيد المشاركون من مواكبة تربوية وأنشطة تهدف إلى تطوير مهاراتهم وتعزيز ثقتهم بأنفسهم وتسهيل اندماجهم الاجتماعي والمهني."
+                data-es="A través de este programa, los participantes reciben apoyo educativo y realizan actividades destinadas a desarrollar sus competencias, reforzar su confianza y facilitar su integración social y profesional.">
                 ومن خلال هذا البرنامج، يستفيد المشاركون من مواكبة تربوية وأنشطة تهدف إلى تطوير مهاراتهم وتعزيز ثقتهم بأنفسهم وتسهيل اندماجهم الاجتماعي والمهني.
             </p>
 
@@ -479,7 +524,6 @@
     </div>
 
 </div>
-
 
 
 <!-- =====================================
@@ -492,13 +536,14 @@
 
         <button type="button"
                 class="actualite-modal-close"
-                aria-label="Fermer">
+                aria-label="Cerrar">
             &times;
         </button>
 
         <h2
             data-fr="Une session de formation pour renforcer la nouvelle vision des Écoles de la Deuxième Chance – Nouvelle Génération (E2C_NG)"
-            data-ar="محطة تكوينية لتعزيز الرؤية الجديدة لمدارس الفرصة الثانية – الجيل الجديد (E2C_NG)">
+            data-ar="محطة تكوينية لتعزيز الرؤية الجديدة لمدارس الفرصة الثانية – الجيل الجديد (E2C_NG)"
+            data-es="Una sesión de formación para reforzar la nueva visión de las Escuelas de Segunda Oportunidad – Nueva Generación (E2C_NG)">
             محطة تكوينية لتعزيز الرؤية الجديدة لمدارس الفرصة الثانية – الجيل الجديد (E2C_NG)
         </h2>
 
@@ -506,18 +551,18 @@
 
             <button type="button"
                     class="e2c-prev"
-                    aria-label="Image précédente">
+                    aria-label="Imagen anterior">
                 &#10094;
             </button>
 
             <img
                 id="e2c-gallery-image"
                 src="images/formation-e2c-1.jfif"
-                alt="Formation E2C_NG à Tanger">
+                alt="Formación E2C_NG en Tánger">
 
             <button type="button"
                     class="e2c-next"
-                    aria-label="Image suivante">
+                    aria-label="Imagen siguiente">
                 &#10095;
             </button>
 
@@ -527,28 +572,38 @@
 
         <div class="taboula-description">
 
-            <p data-fr="Dans le cadre du renforcement des capacités des acteurs associatifs et éducatifs, l’Association Pont du Succès pour l’Éducation et le Développement Durable de Tétouan a participé, les 04 et 05 novembre 2026 à Tanger, à une session de formation organisée en partenariat avec le Réseau des Associations des Écoles de la Deuxième Chance – Nouvelle Génération au Maroc, la Direction de l’enseignement de rattrapage et de l’éducation inclusive, ainsi que l’Académie Régionale de l’Éducation et de la Formation de Tanger-Tétouan-Al Hoceïma."
-                   data-ar="في إطار تعزيز قدرات الفاعلين الجمعويين والتربويين، شاركت جمعية جسر النجاح للتربية والتنمية المستدامة بتطوان يومي 04 و05 نونبر 2026 بمدينة طنجة، في أشغال الدورة التكوينية المنظمة بشراكة بين شبكة جمعيات مدارس الفرصة الثانية – الجيل الجديد بالمغرب، ومديرية التمدرس الاستدراكي والتربية الدامجة، والأكاديمية الجهوية للتربية والتكوين لجهة طنجة–تطوان–الحسيمة.">
+            <p
+                data-fr="Dans le cadre du renforcement des capacités des acteurs associatifs et éducatifs, l’Association Pont du Succès pour l’Éducation et le Développement Durable de Tétouan a participé, les 04 et 05 novembre 2026 à Tanger, à une session de formation organisée en partenariat avec le Réseau des Associations des Écoles de la Deuxième Chance – Nouvelle Génération au Maroc, la Direction de l’enseignement de rattrapage et de l’éducation inclusive, ainsi que l’Académie Régionale de l’Éducation et de la Formation de Tanger-Tétouan-Al Hoceïma."
+                data-ar="في إطار تعزيز قدرات الفاعلين الجمعويين والتربويين، شاركت جمعية جسر النجاح للتربية والتنمية المستدامة بتطوان يومي 04 و05 نونبر 2026 بمدينة طنجة، في أشغال الدورة التكوينية المنظمة بشراكة بين شبكة جمعيات مدارس الفرصة الثانية – الجيل الجديد بالمغرب، ومديرية التمدرس الاستدراكي والتربية الدامجة، والأكاديمية الجهوية للتربية والتكوين لجهة طنجة–تطوان–الحسيمة."
+                data-es="En el marco del fortalecimiento de las capacidades de los actores asociativos y educativos, la Asociación Puente del Éxito para la Educación y el Desarrollo Sostenible de Tetuán participó los días 4 y 5 de noviembre de 2026 en Tánger en una sesión de formación organizada en colaboración con la Red de Asociaciones de las Escuelas de Segunda Oportunidad – Nueva Generación en Marruecos, la Dirección de Enseñanza de Recuperación y Educación Inclusiva, así como la Academia Regional de Educación y Formación de Tánger-Tetuán-Alhucemas.">
                 في إطار تعزيز قدرات الفاعلين الجمعويين والتربويين، شاركت جمعية جسر النجاح للتربية والتنمية المستدامة بتطوان يومي 04 و05 نونبر 2026 بمدينة طنجة، في أشغال الدورة التكوينية المنظمة بشراكة بين شبكة جمعيات مدارس الفرصة الثانية – الجيل الجديد بالمغرب، ومديرية التمدرس الاستدراكي والتربية الدامجة، والأكاديمية الجهوية للتربية والتكوين لجهة طنجة–تطوان–الحسيمة.
             </p>
 
-            <p data-fr="Cette session a permis d’approfondir la nouvelle vision des Écoles de la Deuxième Chance, fondée sur le repérage précoce du décrochage scolaire, la coordination avec les cellules de veille, l’accompagnement éducatif et social, la formation professionnelle, l’insertion et le suivi continu des bénéficiaires."
-               data-ar="وقد شكلت هذه الدورة مناسبة للتعمق في التصور الجديد لمدارس الفرصة الثانية، والانتقال من المقاربة التقليدية القائمة على استقبال وتأهيل الشباب المنقطعين عن الدراسة، إلى مقاربة مندمجة تقوم على الرصد المبكر للهدر المدرسي، والتنسيق مع خلايا اليقظة بالمؤسسات التعليمية، والمواكبة التربوية والاجتماعية، والتأهيل المهني، وصولاً إلى الإدماج والتتبع المستمر بعد التكوين.">
+            <p
+                data-fr="Cette session a permis d’approfondir la nouvelle vision des Écoles de la Deuxième Chance, fondée sur le repérage précoce du décrochage scolaire, la coordination avec les cellules de veille, l’accompagnement éducatif et social, la formation professionnelle, l’insertion et le suivi continu des bénéficiaires."
+                data-ar="وقد شكلت هذه الدورة مناسبة للتعمق في التصور الجديد لمدارس الفرصة الثانية، والانتقال من المقاربة التقليدية القائمة على استقبال وتأهيل الشباب المنقطعين عن الدراسة، إلى مقاربة مندمجة تقوم على الرصد المبكر للهدر المدرسي، والتنسيق مع خلايا اليقظة بالمؤسسات التعليمية، والمواكبة التربوية والاجتماعية، والتأهيل المهني، وصولاً إلى الإدماج والتتبع المستمر بعد التكوين."
+                data-es="Esta sesión permitió profundizar en la nueva visión de las Escuelas de Segunda Oportunidad, basada en la detección temprana del abandono escolar, la coordinación con los equipos de seguimiento, el acompañamiento educativo y social, la formación profesional, la integración y el seguimiento continuo de los beneficiarios.">
                 وقد شكلت هذه الدورة مناسبة للتعمق في التصور الجديد لمدارس الفرصة الثانية، والانتقال من المقاربة التقليدية القائمة على استقبال وتأهيل الشباب المنقطعين عن الدراسة، إلى مقاربة مندمجة تقوم على الرصد المبكر للهدر المدرسي، والتنسيق مع خلايا اليقظة بالمؤسسات التعليمية، والمواكبة التربوية والاجتماعية، والتأهيل المهني، وصولاً إلى الإدماج والتتبع المستمر بعد التكوين.
             </p>
 
-            <p data-fr="Les travaux ont également porté sur le développement des programmes des centres, le renforcement des partenariats locaux et la bonne gouvernance des projets, tout en soulignant l’importance de la coordination entre les différents intervenants."
-               data-ar="كما تناولت أشغال الدورة آليات تطوير برامج العمل داخل المراكز، وتعزيز الشراكات المحلية، وتكريس مبادئ الحكامة الجيدة في تدبير المشاريع، مع التأكيد على أهمية التنسيق وتكامل الأدوار بين مختلف المتدخلين.">
+            <p
+                data-fr="Les travaux ont également porté sur le développement des programmes des centres, le renforcement des partenariats locaux et la bonne gouvernance des projets, tout en soulignant l’importance de la coordination entre les différents intervenants."
+                data-ar="كما تناولت أشغال الدورة آليات تطوير برامج العمل داخل المراكز، وتعزيز الشراكات المحلية، وتكريس مبادئ الحكامة الجيدة في تدبير المشاريع، مع التأكيد على أهمية التنسيق وتكامل الأدوار بين مختلف المتدخلين."
+                data-es="Los trabajos también abordaron el desarrollo de los programas de los centros, el fortalecimiento de las alianzas locales y la buena gobernanza de los proyectos, destacando la importancia de la coordinación entre los diferentes actores.">
                 كما تناولت أشغال الدورة آليات تطوير برامج العمل داخل المراكز، وتعزيز الشراكات المحلية، وتكريس مبادئ الحكامة الجيدة في تدبير المشاريع، مع التأكيد على أهمية التنسيق وتكامل الأدوار بين مختلف المتدخلين.
             </p>
 
-            <p data-fr="La réussite des Écoles de la Deuxième Chance ne se mesure pas uniquement au nombre de jeunes accueillis, mais aussi à leur capacité à prévenir le décrochage scolaire, à reconstruire les parcours éducatifs et à favoriser une insertion sociale et professionnelle durable."
-               data-ar="ومن أبرز الخلاصات التي أكدت عليها هذه المحطة، أن نجاح مدارس الفرصة الثانية لا يقاس فقط بعدد المستفيدين الذين تستقبلهم، بل بمدى قدرتها على منع الهدر المدرسي، واستعادة مسارات الشباب التعليمية، وفتح آفاق حقيقية أمام إدماجهم الاجتماعي والمهني، وضمان استمرارية هذا الإدماج.">
+            <p
+                data-fr="La réussite des Écoles de la Deuxième Chance ne se mesure pas uniquement au nombre de jeunes accueillis, mais aussi à leur capacité à prévenir le décrochage scolaire, à reconstruire les parcours éducatifs et à favoriser une insertion sociale et professionnelle durable."
+                data-ar="ومن أبرز الخلاصات التي أكدت عليها هذه المحطة، أن نجاح مدارس الفرصة الثانية لا يقاس فقط بعدد المستفيدين الذين تستقبلهم، بل بمدى قدرتها على منع الهدر المدرسي، واستعادة مسارات الشباب التعليمية، وفتح آفاق حقيقية أمام إدماجهم الاجتماعي والمهني، وضمان استمرارية هذا الإدماج."
+                data-es="El éxito de las Escuelas de Segunda Oportunidad no se mide únicamente por el número de jóvenes acogidos, sino también por su capacidad para prevenir el abandono escolar, reconstruir las trayectorias educativas y promover una integración social y profesional duradera.">
                 ومن أبرز الخلاصات التي أكدت عليها هذه المحطة، أن نجاح مدارس الفرصة الثانية لا يقاس فقط بعدد المستفيدين الذين تستقبلهم، بل بمدى قدرتها على منع الهدر المدرسي، واستعادة مسارات الشباب التعليمية، وفتح آفاق حقيقية أمام إدماجهم الاجتماعي والمهني، وضمان استمرارية هذا الإدماج.
             </p>
 
-            <p data-fr="Nous remercions les organisateurs, les encadrants et tous les participants pour la richesse des échanges et le partage des expériences. Ensemble pour une École de la Deuxième Chance plus ouverte, plus efficace et ayant un impact réel dans la vie des jeunes."
-               data-ar="كل الشكر والتقدير للجهات المنظمة والمؤطرة، ولكافة المشاركين على غنى النقاشات وتبادل التجارب والخبرات. معاً من أجل مدرسة الفرصة الثانية أكثر انفتاحاً، وفعالية، وأثراً في حياة الشباب.">
+            <p
+                data-fr="Nous remercions les organisateurs, les encadrants et tous les participants pour la richesse des échanges et le partage des expériences. Ensemble pour une École de la Deuxième Chance plus ouverte, plus efficace et ayant un impact réel dans la vie des jeunes."
+                data-ar="كل الشكر والتقدير للجهات المنظمة والمؤطرة، ولكافة المشاركين على غنى النقاشات وتبادل التجارب والخبرات. معاً من أجل مدرسة الفرصة الثانية أكثر انفتاحاً، وفعالية، وأثراً في حياة الشباب."
+                data-es="Agradecemos a los organizadores, formadores y a todos los participantes por la riqueza de los intercambios y el intercambio de experiencias. Juntos por una Escuela de Segunda Oportunidad más abierta, eficaz y con un impacto real en la vida de los jóvenes.">
                 كل الشكر والتقدير للجهات المنظمة والمؤطرة، ولكافة المشاركين على غنى النقاشات وتبادل التجارب والخبرات. معاً من أجل مدرسة الفرصة الثانية أكثر انفتاحاً، وفعالية، وأثراً في حياة الشباب.
             </p>
 
@@ -559,10 +614,8 @@
 
 
 <!-- =====================================
-     END ACTUALITE MODAL
+     ACTUALITE MODAL - PARTENARIAT
 ===================================== -->
-
-<!-- ACTUALITE MODAL - PARTENARIAT -->
 
 <div class="actualite-modal" id="partenariat-modal" aria-hidden="true">
 
@@ -570,13 +623,14 @@
 
         <button type="button"
                 class="actualite-modal-close"
-                aria-label="Fermer">
+                aria-label="Cerrar">
             &times;
         </button>
 
         <h2
             data-fr="Signature de la convention de partenariat"
-            data-ar="توقيع اتفاقية الشراكة">
+            data-ar="توقيع اتفاقية الشراكة"
+            data-es="Firma del convenio de colaboración">
             توقيع اتفاقية الشراكة
         </h2>
 
@@ -584,18 +638,18 @@
 
             <button type="button"
                     class="partenariat-prev"
-                    aria-label="Image précédente">
+                    aria-label="Imagen anterior">
                 &#10094;
             </button>
 
             <img
                 id="partenariat-gallery-image"
                 src="images/partenariat-1.jpeg"
-                alt="Signature de la convention de partenariat">
+                alt="Firma del convenio de colaboración">
 
             <button type="button"
                     class="partenariat-next"
-                    aria-label="Image suivante">
+                    aria-label="Imagen siguiente">
                 &#10095;
             </button>
 
@@ -603,904 +657,1013 @@
 
         <div class="partenariat-gallery-dots"></div>
 
-        
-<div class="taboula-description">
+        <div class="taboula-description">
 
-    <h3
-        data-fr="Signature d’une convention de partenariat pour la mise en place du programme « Deuxième Chance – Nouvelle Génération »"
-        data-ar="توقيع اتفاقية شراكة لإحداث وتنزيل برنامج «الفرصة الثانية – الجيل الجديد»">
-        توقيع اتفاقية شراكة لإحداث وتنزيل برنامج «الفرصة الثانية – الجيل الجديد»
-    </h3>
+            <h3
+                data-fr="Signature d’une convention de partenariat pour la mise en place du programme « Deuxième Chance – Nouvelle Génération »"
+                data-ar="توقيع اتفاقية شراكة لإحداث وتنزيل برنامج «الفرصة الثانية – الجيل الجديد»"
+                data-es="Firma de un convenio de colaboración para la puesta en marcha del programa «Segunda Oportunidad – Nueva Generación»">
+                توقيع اتفاقية شراكة لإحداث وتنزيل برنامج «الفرصة الثانية – الجيل الجديد»
+            </h3>
 
-    <p
-        data-fr="Tétouan, le 11 septembre 2026 – Dans le cadre du renforcement du partenariat effectif entre les acteurs de la société civile et les secteurs gouvernementaux, et dans le souci de promouvoir la proximité et l’inclusion sociale, l’Association Pont du Succès pour l’Éducation et le Développement Durable de Tétouan a signé une convention de partenariat stratégique avec la Direction provinciale de l’Entraide Nationale."
-        data-ar="تطوان، 11 شتنبر 2026 – في إطار تعزيز الشراكة الفعلية بين فعاليات المجتمع المدني والقطاعات الحكومية، وتكريساً لثقافة القرب والإدماج الاجتماعي، قامت جمعية جسر النجاح للتربية والتنمية المستدامة بتطوان بتوقيع اتفاقية شراكة استراتيجية مع المديرية الإقليمية للتعاون الوطني.">
-        تطوان، 11 شتنبر 2026 – في إطار تعزيز الشراكة الفعلية بين فعاليات المجتمع المدني والقطاعات الحكومية، وتكريساً لثقافة القرب والإدماج الاجتماعي، قامت جمعية جسر النجاح للتربية والتنمية المستدامة بتطوان بتوقيع اتفاقية شراكة استراتيجية مع المديرية الإقليمية للتعاون الوطني.
-    </p>
+            <p
+                data-fr="Tétouan, le 11 septembre 2026 – Dans le cadre du renforcement du partenariat effectif entre les acteurs de la société civile et les secteurs gouvernementaux, et dans le souci de promouvoir la proximité et l’inclusion sociale, l’Association Pont du Succès pour l’Éducation et le Développement Durable de Tétouan a signé une convention de partenariat stratégique avec la Direction provinciale de l’Entraide Nationale."
+                data-ar="تطوان، 11 شتنبر 2026 – في إطار تعزيز الشراكة الفعلية بين فعاليات المجتمع المدني والقطاعات الحكومية، وتكريساً لثقافة القرب والإدماج الاجتماعي، قامت جمعية جسر النجاح للتربية والتنمية المستدامة بتطوان بتوقيع اتفاقية شراكة استراتيجية مع المديرية الإقليمية للتعاون الوطني."
+                data-es="Tetuán, 11 de septiembre de 2026 – En el marco del fortalecimiento de la cooperación efectiva entre los actores de la sociedad civil y los sectores gubernamentales, y con el objetivo de promover la proximidad y la inclusión social, la Asociación Puente del Éxito para la Educación y el Desarrollo Sostenible de Tetuán firmó un convenio de colaboración estratégica con la Dirección Provincial de la Entraide Nationale.">
+                تطوان، 11 شتنبر 2026 – في إطار تعزيز الشراكة الفعلية بين فعاليات المجتمع المدني والقطاعات الحكومية، وتكريساً لثقافة القرب والإدماج الاجتماعي، قامت جمعية جسر النجاح للتربية والتنمية المستدامة بتطوان بتوقيع اتفاقية شراكة استراتيجية مع المديرية الإقليمية للتعاون الوطني.
+            </p>
 
-    <p
-        data-fr="Cette convention porte sur la mise en place et le déploiement du programme « Deuxième Chance – Nouvelle Génération » au Complexe de Qualification Sociale Taboula, situé au quartier Al Wiqaya. Il s’agit d’un projet de réforme et de développement visant à lutter contre le décrochage scolaire et à offrir une nouvelle opportunité aux jeunes et adolescents déscolarisés, afin de favoriser leur insertion sociale et professionnelle, à travers leur qualification et leur formation selon les besoins du marché du travail et les exigences d’une insertion durable."
-        data-ar="وتخص هذه الاتفاقية إحداث وتنزيل برنامج «الفرصة الثانية – الجيل الجديد» بمركب التأهيل الاجتماعي طابولة، حي الوقاية. وهو ورش إصلاحي وتنموي هادف يرمي إلى محاربة الهدر المدرسي، ومنح فرصة جديدة للشباب واليافعين خارج أسوار المدرسة من أجل الاندماج المهني والاجتماعي، عبر تأهيلهم وتكوينهم وفق حاجيات سوق العمل والإدماج المستدام.">
-        وتخص هذه الاتفاقية إحداث وتنزيل برنامج «الفرصة الثانية – الجيل الجديد» بمركب التأهيل الاجتماعي طابولة، حي الوقاية. وهو ورش إصلاحي وتنموي هادف يرمي إلى محاربة الهدر المدرسي، ومنح فرصة جديدة للشباب واليافعين خارج أسوار المدرسة من أجل الاندماج المهني والاجتماعي، عبر تأهيلهم وتكوينهم وفق حاجيات سوق العمل والإدماج المستدام.
-    </p>
+            <p
+                data-fr="Cette convention porte sur la mise en place et le déploiement du programme « Deuxième Chance – Nouvelle Génération » au Complexe de Qualification Sociale Taboula, situé au quartier Al Wiqaya. Il s’agit d’un projet de réforme et de développement visant à lutter contre le décrochage scolaire et à offrir une nouvelle opportunité aux jeunes et adolescents déscolarisés, afin de favoriser leur insertion sociale et professionnelle, à travers leur qualification et leur formation selon les besoins du marché du travail et les exigences d’une insertion durable."
+                data-ar="وتخص هذه الاتفاقية إحداث وتنزيل برنامج «الفرصة الثانية – الجيل الجديد» بمركب التأهيل الاجتماعي طابولة، حي الوقاية. وهو ورش إصلاحي وتنموي هادف يرمي إلى محاربة الهدر المدرسي، ومنح فرصة جديدة للشباب واليافعين خارج أسوار المدرسة من أجل الاندماج المهني والاجتماعي، عبر تأهيلهم وتكوينهم وفق حاجيات سوق العمل والإدماج المستدام."
+                data-es="Este convenio tiene como objetivo establecer y poner en marcha el programa «Segunda Oportunidad – Nueva Generación» en el Complejo de Cualificación Social Taboula, situado en el barrio Al Wiqaya. Se trata de un proyecto de reforma y desarrollo destinado a combatir el abandono escolar y ofrecer una nueva oportunidad a los jóvenes y adolescentes que han dejado la escuela, favoreciendo su integración social y profesional mediante su cualificación y formación, de acuerdo con las necesidades del mercado laboral y las exigencias de una integración sostenible.">
+                وتخص هذه الاتفاقية إحداث وتنزيل برنامج «الفرصة الثانية – الجيل الجديد» بمركب التأهيل الاجتماعي طابولة، حي الوقاية. وهو ورش إصلاحي وتنموي هادف يرمي إلى محاربة الهدر المدرسي، ومنح فرصة جديدة للشباب واليافعين خارج أسوار المدرسة من أجل الاندماج المهني والاجتماعي، عبر تأهيلهم وتكوينهم وفق حاجيات سوق العمل والإدماج المستدام.
+            </p>
 
-    <p
-        data-fr="La cérémonie de signature s’est déroulée dans une atmosphère positive, marquée par l’esprit de responsabilité et de coopération entre le président de l’association et le directeur provincial de l’Entraide Nationale. Les objectifs fondamentaux de ce partenariat ont été présentés. Celui-ci constituera sans aucun doute une valeur ajoutée aux services sociaux et éducatifs proposés au Complexe de Qualification Sociale Taboula, traduisant ainsi une vision commune visant à améliorer les conditions de l’enfance et de la jeunesse et à les préparer à un avenir prometteur."
-        data-ar="وقد جرى حفل التوقيع في أجواء إيجابية طبعها روح المسؤولية والتعاون المشترك بين رئيس الجمعية والمدير الإقليمي للتعاون الوطني، حيث تم استعراض الأهداف الأساسية لهذه الشراكة التي ستشكل لا محالة إضافة نوعية للخدمات الاجتماعية والتربوية المقدمة بمركب التأهيل الاجتماعي طابولة، مما يترجم الرؤية المشتركة في النهوض بأوضاع الطفولة والشباب وتأهيلهم لمستقبل واعد.">
-        وقد جرى حفل التوقيع في أجواء إيجابية طبعها روح المسؤولية والتعاون المشترك بين رئيس الجمعية والمدير الإقليمي للتعاون الوطني، حيث تم استعراض الأهداف الأساسية لهذه الشراكة التي ستشكل لا محالة إضافة نوعية للخدمات الاجتماعية والتربوية المقدمة بمركب التأهيل الاجتماعي طابولة، مما يترجم الرؤية المشتركة في النهوض بأوضاع الطفولة والشباب وتأهيلهم لمستقبل واعد.
-    </p>
+            <p
+                data-fr="La cérémonie de signature s’est déroulée dans une atmosphère positive, marquée par l’esprit de responsabilité et de coopération entre le président de l’association et le directeur provincial de l’Entraide Nationale. Les objectifs fondamentaux de ce partenariat ont été présentés. Celui-ci constituera sans aucun doute une valeur ajoutée aux services sociaux et éducatifs proposés au Complexe de Qualification Sociale Taboula, traduisant ainsi une vision commune visant à améliorer les conditions de l’enfance et de la jeunesse et à les préparer à un avenir prometteur."
+                data-ar="وقد جرى حفل التوقيع في أجواء إيجابية طبعها روح المسؤولية والتعاون المشترك بين رئيس الجمعية والمدير الإقليمي للتعاون الوطني، حيث تم استعراض الأهداف الأساسية لهذه الشراكة التي ستشكل لا محالة إضافة نوعية للخدمات الاجتماعية والتربوية المقدمة بمركب التأهيل الاجتماعي طابولة، مما يترجم الرؤية المشتركة في النهوض بأوضاع الطفولة والشباب وتأهيلهم لمستقبل واعد."
+                data-es="La ceremonia de firma se desarrolló en un ambiente positivo, marcado por el espíritu de responsabilidad y cooperación entre el presidente de la asociación y el director provincial de la Entraide Nationale. Se presentaron los objetivos fundamentales de esta colaboración, que sin duda aportará un valor añadido a los servicios sociales y educativos ofrecidos en el Complejo de Cualificación Social Taboula, reflejando una visión compartida para mejorar las condiciones de la infancia y la juventud y prepararlas para un futuro prometedor.">
+                وقد جرى حفل التوقيع في أجواء إيجابية طبعها روح المسؤولية والتعاون المشترك بين رئيس الجمعية والمدير الإقليمي للتعاون الوطني، حيث تم استعراض الأهداف الأساسية لهذه الشراكة التي ستشكل لا محالة إضافة نوعية للخدمات الاجتماعية والتربوية المقدمة بمركب التأهيل الاجتماعي طابولة، مما يترجم الرؤية المشتركة في النهوض بأوضاع الطفولة والشباب وتأهيلهم لمستقبل واعد.
+            </p>
 
-    <p
-        data-fr="Cette initiative confirme l’engagement de l’Association Pont du Succès pour l’Éducation et le Développement Durable à renforcer la coopération avec les institutions publiques, au service du développement durable et de l’action sociale constructive dans la province."
-        data-ar="وتأتي هذه الخطوة لتؤكد حرص جمعية جسر النجاح للتربية والتنمية المستدامة على مد جسور التعاون مع المؤسسات العمومية خدمةً للتنمية المستدامة والعمل الاجتماعي الجاد بالإقليم.">
-        وتأتي هذه الخطوة لتؤكد حرص جمعية جسر النجاح للتربية والتنمية المستدامة على مد جسور التعاون مع المؤسسات العمومية خدمةً للتنمية المستدامة والعمل الاجتماعي الجاد بالإقليم.
-    </p>
+            <p
+                data-fr="Cette initiative confirme l’engagement de l’Association Pont du Succès pour l’Éducation et le Développement Durable à renforcer la coopération avec les institutions publiques, au service du développement durable et de l’action sociale constructive dans la province."
+                data-ar="وتأتي هذه الخطوة لتؤكد حرص جمعية جسر النجاح للتربية والتنمية المستدامة على مد جسور التعاون مع المؤسسات العمومية خدمةً للتنمية المستدامة والعمل الاجتماعي الجاد بالإقليم."
+                data-es="Esta iniciativa confirma el compromiso de la Asociación Puente del Éxito para la Educación y el Desarrollo Sostenible de reforzar la cooperación con las instituciones públicas, al servicio del desarrollo sostenible y de una acción social constructiva en la provincia.">
+                وتأتي هذه الخطوة لتؤكد حرص جمعية جسر النجاح للتربية والتنمية المستدامة على مد جسور التعاون مع المؤسسات العمومية خدمةً للتنمية المستدامة والعمل الاجتماعي الجاد بالإقليم.
+            </p>
 
-</div>
+        </div>
+
+    </div>
 
 </div>
 
 <!-- END ACTUALITE MODAL -->
-
-
-
-<!-- END ACTUALITE MODAL -->
-
 
 </section>
 
 
         <section id="association">
-            <h2
-                data-fr="Notre association"
-                data-ar="جمعيتنا">
-                Notre association
-            </h2>
-        
-            <p class="association-intro"
-               data-fr="L’Association Pont du Succès pour l’Éducation et le Développement Durable, créée à Tétouan, est une association régionale à caractère social, éducatif et culturel."
-               data-ar="جمعية جسر النجاح للتربية والتنمية المستدامة، تأسست بمدينة تطوان، وهي جمعية جهوية ذات طابع اجتماعي وتربوي وثقافي.">
-                L’Association Pont du Succès pour l’Éducation et le Développement Durable,
-                créée à Tétouan, est une association régionale à caractère social,
-                éducatif et culturel.
+
+    <h2
+        data-fr="Notre association"
+        data-ar="جمعيتنا"
+        data-es="Nuestra asociación">
+        Notre association
+    </h2>
+
+    <p class="association-intro"
+       data-fr="L’Association Pont du Succès pour l’Éducation et le Développement Durable, créée à Tétouan, est une association régionale à caractère social, éducatif et culturel."
+       data-ar="جمعية جسر النجاح للتربية والتنمية المستدامة، تأسست بمدينة تطوان، وهي جمعية جهوية ذات طابع اجتماعي وتربوي وثقافي."
+       data-es="La Asociación Puente del Éxito para la Educación y el Desarrollo Sostenible, fundada en Tetuán, es una asociación regional de carácter social, educativo y cultural.">
+        L’Association Pont du Succès pour l’Éducation et le Développement Durable,
+        créée à Tétouan, est une association régionale à caractère social,
+        éducatif et culturel.
+    </p>
+
+    <p class="association-intro"
+       data-fr="Elle œuvre à travers des programmes, des projets et des actions de sensibilisation en faveur des enfants, des jeunes, des femmes et des publics en situation de vulnérabilité."
+       data-ar="تعمل الجمعية من خلال برامج ومشاريع وأنشطة تحسيسية لفائدة الأطفال والشباب والنساء والفئات في وضعية هشاشة."
+       data-es="La asociación trabaja mediante programas, proyectos y acciones de sensibilización en favor de los niños, los jóvenes, las mujeres y las personas en situación de vulnerabilidad.">
+        Elle œuvre à travers des programmes, des projets et des actions de
+        sensibilisation en faveur des enfants, des jeunes, des femmes et des
+        publics en situation de vulnérabilité.
+    </p>
+
+    <div class="association-content">
+
+        <div class="association-card">
+
+            <h3
+                data-fr="Notre mission"
+                data-ar="مهمتنا"
+                data-es="Nuestra misión">
+                Notre mission
+            </h3>
+
+            <p
+                data-fr="Notre mission est de contribuer au développement humain et social en favorisant l’accès à l’éducation, à la formation et à l’apprentissage tout au long de la vie."
+                data-ar="تتمثل مهمتنا في المساهمة في التنمية البشرية والاجتماعية من خلال تعزيز الولوج إلى التعليم والتكوين والتعلم مدى الحياة."
+                data-es="Nuestra misión es contribuir al desarrollo humano y social promoviendo el acceso a la educación, la formación y el aprendizaje a lo largo de toda la vida.">
+                Notre mission est de contribuer au développement humain et social
+                en favorisant l’accès à l’éducation, à la formation et à
+                l’apprentissage tout au long de la vie.
             </p>
-        
-            <p class="association-intro"
-               data-fr="Elle œuvre à travers des programmes, des projets et des actions de sensibilisation en faveur des enfants, des jeunes, des femmes et des publics en situation de vulnérabilité."
-               data-ar="تعمل الجمعية من خلال برامج ومشاريع وأنشطة تحسيسية لفائدة الأطفال والشباب والنساء والفئات في وضعية هشاشة.">
-                Elle œuvre à travers des programmes, des projets et des actions de
-                sensibilisation en faveur des enfants, des jeunes, des femmes et des
-                publics en situation de vulnérabilité.
-            </p>
-        
-            <div class="association-content">
+
+            <ul>
+
+                <li
+                    data-fr="Lutter contre l’analphabétisme et développer des programmes d’alphabétisation."
+                    data-ar="المساهمة في محاربة الأمية وتطوير برامج محو الأمية وما بعد محو الأمية."
+                    data-es="Combatir el analfabetismo y desarrollar programas de alfabetización y posalfabetización.">
+                    Lutter contre l’analphabétisme et développer des programmes d’alphabétisation.
+                </li>
+
+                <li
+                    data-fr="Accompagner les enfants et les jeunes menacés de décrochage scolaire."
+                    data-ar="مواكبة الأطفال والشباب المهددين بالانقطاع عن الدراسة."
+                    data-es="Acompañar a los niños y jóvenes en riesgo de abandonar sus estudios.">
+                    Accompagner les enfants et les jeunes menacés de décrochage scolaire.
+                </li>
+
+                <li
+                    data-fr="Favoriser la réintégration scolaire et l’insertion professionnelle."
+                    data-ar="تعزيز إعادة الإدماج المدرسي والإدماج المهني."
+                    data-es="Promover la reintegración escolar y la inserción profesional.">
+                    Favoriser la réintégration scolaire et l’insertion professionnelle.
+                </li>
+
+                <li
+                    data-fr="Promouvoir l’éducation préscolaire et les approches pédagogiques modernes."
+                    data-ar="النهوض بالتعليم الأولي والمناهج التربوية الحديثة."
+                    data-es="Promover la educación preescolar y los enfoques pedagógicos modernos.">
+                    Promouvoir l’éducation préscolaire et les approches pédagogiques modernes.
+                </li>
+
+                <li
+                    data-fr="Sensibiliser aux règles de sécurité routière."
+                    data-ar="تحسيس الأطفال ومستعملي الطريق بقواعد السلامة الطرقية."
+                    data-es="Sensibilizar sobre las normas de seguridad vial.">
+                    Sensibiliser aux règles de sécurité routière.
+                </li>
+
+                <li
+                    data-fr="Promouvoir les droits des femmes et leur participation à la vie locale."
+                    data-ar="تعزيز حقوق المرأة ومشاركتها في تدبير الشأن المحلي."
+                    data-es="Promover los derechos de las mujeres y su participación en la vida local.">
+                    Promouvoir les droits des femmes et leur participation à la vie locale.
+                </li>
+
+                <li
+                    data-fr="Développer des activités culturelles, sociales et éducatives."
+                    data-ar="تنمية الأنشطة الثقافية والاجتماعية والتربوية."
+                    data-es="Desarrollar actividades culturales, sociales y educativas.">
+                    Développer des activités culturelles, sociales et éducatives.
+                </li>
+
+                <li
+                    data-fr="Lutter contre le travail des enfants."
+                    data-ar="المساهمة في محاربة ظاهرة تشغيل الأطفال."
+                    data-es="Contribuir a combatir el trabajo infantil.">
+                    Lutter contre le travail des enfants.
+                </li>
+
+            </ul>
+
+        </div>
         
                 <div class="association-card">
-        
-                    <h3
-                        data-fr="Notre mission"
-                        data-ar="مهمتنا">
-                        Notre mission
-                    </h3>
-        
-                    <p
-                        data-fr="Notre mission est de contribuer au développement humain et social en favorisant l’accès à l’éducation, à la formation et à l’apprentissage tout au long de la vie."
-                        data-ar="تتمثل مهمتنا في المساهمة في التنمية البشرية والاجتماعية من خلال تعزيز الولوج إلى التعليم والتكوين والتعلم مدى الحياة.">
-                        Notre mission est de contribuer au développement humain et social
-                        en favorisant l’accès à l’éducation, à la formation et à
-                        l’apprentissage tout au long de la vie.
-                    </p>
-        
-                    <ul>
-        
-                        <li
-                            data-fr="Lutter contre l’analphabétisme et développer des programmes d’alphabétisation."
-                            data-ar="المساهمة في محاربة الأمية وتطوير برامج محو الأمية وما بعد محو الأمية.">
-                            Lutter contre l’analphabétisme et développer des programmes d’alphabétisation.
-                        </li>
-        
-                        <li
-                            data-fr="Accompagner les enfants et les jeunes menacés de décrochage scolaire."
-                            data-ar="مواكبة الأطفال والشباب المهددين بالانقطاع عن الدراسة.">
-                            Accompagner les enfants et les jeunes menacés de décrochage scolaire.
-                        </li>
-        
-                        <li
-                            data-fr="Favoriser la réintégration scolaire et l’insertion professionnelle."
-                            data-ar="تعزيز إعادة الإدماج المدرسي والإدماج المهني.">
-                            Favoriser la réintégration scolaire et l’insertion professionnelle.
-                        </li>
-        
-                        <li
-                            data-fr="Promouvoir l’éducation préscolaire et les approches pédagogiques modernes."
-                            data-ar="النهوض بالتعليم الأولي والمناهج التربوية الحديثة.">
-                            Promouvoir l’éducation préscolaire et les approches pédagogiques modernes.
-                        </li>
-        
-                        <li
-                            data-fr="Sensibiliser aux règles de sécurité routière."
-                            data-ar="تحسيس الأطفال ومستعملي الطريق بقواعد السلامة الطرقية.">
-                            Sensibiliser aux règles de sécurité routière.
-                        </li>
-        
-                        <li
-                            data-fr="Promouvoir les droits des femmes et leur participation à la vie locale."
-                            data-ar="تعزيز حقوق المرأة ومشاركتها في تدبير الشأن المحلي.">
-                            Promouvoir les droits des femmes et leur participation à la vie locale.
-                        </li>
-        
-                        <li
-                            data-fr="Développer des activités culturelles, sociales et éducatives."
-                            data-ar="تنمية الأنشطة الثقافية والاجتماعية والتربوية.">
-                            Développer des activités culturelles, sociales et éducatives.
-                        </li>
-        
-                        <li
-                            data-fr="Lutter contre le travail des enfants."
-                            data-ar="المساهمة في محاربة ظاهرة تشغيل الأطفال.">
-                            Lutter contre le travail des enfants.
-                        </li>
-        
-                    </ul>
-        
-                </div>
-        
-                <div class="association-card">
-        
-                    <h3
-                        data-fr="Nos domaines d’intervention"
-                        data-ar="مجالات تدخلنا">
-                        Nos domaines d’intervention
-                    </h3>
-        
-                    <div class="domaines">
-        
-                        <div data-fr="🎓 Éducation" data-ar="🎓 التعليم">
-                            🎓 Éducation
-                        </div>
-        
-                        <div data-fr="👧 Enfance & Jeunesse" data-ar="👧 الطفولة والشباب">
-                            👧 Enfance & Jeunesse
-                        </div>
-        
-                        <div data-fr="📚 Alphabétisation" data-ar="📚 محو الأمية">
-                            📚 Alphabétisation
-                        </div>
-        
-                        <div data-fr="🚦 Sécurité routière" data-ar="🚦 السلامة الطرقية">
-                            🚦 Sécurité routière
-                        </div>
-        
-                        <div data-fr="👩 Femmes & Égalité" data-ar="👩 المرأة والمساواة">
-                            👩 Femmes & Égalité
-                        </div>
-        
-                        <div data-fr="💼 Formation & Insertion" data-ar="💼 التكوين والإدماج">
-                            💼 Formation & Insertion
-                        </div>
-        
-                        <div data-fr="🎨 Culture & Société" data-ar="🎨 الثقافة والمجتمع">
-                            🎨 Culture & Société
-                        </div>
-        
-                        <div data-fr="🌱 Développement durable" data-ar="🌱 التنمية المستدامة">
-                            🌱 Développement durable
-                        </div>
-        
-                    </div>
-        
-                </div>
-        
-            </div>
-        
-        </section>
+
+    <h3
+        data-fr="Nos domaines d’intervention"
+        data-ar="مجالات تدخلنا"
+        data-es="Nuestros ámbitos de actuación">
+        Nos domaines d’intervention
+    </h3>
+
+    <div class="domaines">
+
+        <div
+            data-fr="🎓 Éducation"
+            data-ar="🎓 التعليم"
+            data-es="🎓 Educación">
+            🎓 Éducation
+        </div>
+
+        <div
+            data-fr="👧 Enfance & Jeunesse"
+            data-ar="👧 الطفولة والشباب"
+            data-es="👧 Infancia y juventud">
+            👧 Enfance & Jeunesse
+        </div>
+
+        <div
+            data-fr="📚 Alphabétisation"
+            data-ar="📚 محو الأمية"
+            data-es="📚 Alfabetización">
+            📚 Alphabétisation
+        </div>
+
+        <div
+            data-fr="🚦 Sécurité routière"
+            data-ar="🚦 السلامة الطرقية"
+            data-es="🚦 Seguridad vial">
+            🚦 Sécurité routière
+        </div>
+
+        <div
+            data-fr="👩 Femmes & Égalité"
+            data-ar="👩 المرأة والمساواة"
+            data-es="👩 Mujeres e igualdad">
+            👩 Femmes & Égalité
+        </div>
+
+        <div
+            data-fr="💼 Formation & Insertion"
+            data-ar="💼 التكوين والإدماج"
+            data-es="💼 Formación e inserción">
+            💼 Formation & Insertion
+        </div>
+
+        <div
+            data-fr="🎨 Culture & Société"
+            data-ar="🎨 الثقافة والمجتمع"
+            data-es="🎨 Cultura y sociedad">
+            🎨 Culture & Société
+        </div>
+
+        <div
+            data-fr="🌱 Développement durable"
+            data-ar="🌱 التنمية المستدامة"
+            data-es="🌱 Desarrollo sostenible">
+            🌱 Développement durable
+        </div>
+
+    </div>
+
+</div>
+
+</div>
+
+</section>
 
         <section id="activites">
-            <h2
-                data-fr="Nos activités"
-                data-ar="أنشطتنا">
-                Nos activités
-            </h2>
-        
-            <p class="activites-intro"
-               data-fr="L’association met en œuvre des activités éducatives, sociales, culturelles et de sensibilisation au service des enfants, des jeunes, des femmes et des publics en situation de vulnérabilité."
-               data-ar="تنفذ الجمعية أنشطة تربوية واجتماعية وثقافية وتحسيسية لفائدة الأطفال والشباب والنساء والفئات في وضعية هشاشة.">
-                L’association met en œuvre des activités éducatives, sociales,
-                culturelles et de sensibilisation au service des enfants,
-                des jeunes, des femmes et des publics en situation de vulnérabilité.
-            </p>
-            
-<div class="activites-grid">
 
-        
-<div class="activite-card flip-card">
+    <h2
+        data-fr="Nos activités"
+        data-ar="أنشطتنا"
+        data-es="Nuestras actividades">
+        Nos activités
+    </h2>
 
-    <div class="flip-card-inner">
+    <p class="activites-intro"
+       data-fr="L’association met en œuvre des activités éducatives, sociales, culturelles et de sensibilisation au service des enfants, des jeunes, des femmes et des publics en situation de vulnérabilité."
+       data-ar="تنفذ الجمعية أنشطة تربوية واجتماعية وثقافية وتحسيسية لفائدة الأطفال والشباب والنساء والفئات في وضعية هشاشة."
+       data-es="La asociación desarrolla actividades educativas, sociales, culturales y de sensibilización dirigidas a niños, jóvenes, mujeres y personas en situación de vulnerabilidad.">
+        L’association met en œuvre des activités éducatives, sociales,
+        culturelles et de sensibilisation au service des enfants,
+        des jeunes, des femmes et des publics en situation de vulnérabilité.
+    </p>
 
-        <!-- الوجه الأمامي -->
-        <div class="flip-card-front">
+    <div class="activites-grid">
 
-            <div class="activite-icon">
-                <img src="images/education 1.jpeg" alt="Éducation">
+        <!-- 1 Éducation -->
+        <div class="activite-card flip-card">
+            <div class="flip-card-inner">
+                <div class="flip-card-front">
+
+                    <div class="activite-icon">
+                        <img src="images/education 1.jpeg" alt="Éducation">
+                    </div>
+
+                    <h3 data-fr="Éducation" data-ar="التعليم" data-es="Educación">
+                        Éducation
+                    </h3>
+
+                    <p
+                        data-fr="Accompagnement éducatif, éducation non formelle, éducation préscolaire et apprentissage tout au long de la vie."
+                        data-ar="المواكبة التربوية، والتربية غير النظامية، والتعليم الأولي، والتعلم مدى الحياة."
+                        data-es="Acompañamiento educativo, educación no formal, educación preescolar y aprendizaje a lo largo de toda la vida.">
+                        Accompagnement éducatif, éducation non formelle,
+                        éducation préscolaire et apprentissage tout au long de la vie.
+                    </p>
+                </div>
+
+                <div class="flip-card-back">
+                    <a href="education.html" class="more-link"
+                       data-fr="En savoir plus" data-ar="المزيد"
+                       data-es="Más información">
+                        En savoir plus
+                    </a>
+                </div>
             </div>
+        </div>
 
-            <h3 data-fr="Éducation" data-ar="التعليم">
-                Éducation
+        <!-- 2 Sécurité routière -->
+        <div class="activite-card">
+            <img src="images/securite-routiere.jpeg"
+                 alt="Sécurité routière" class="activite-image">
+
+            <h3 data-fr="Sécurité routière"
+                data-ar="السلامة الطرقية"
+                data-es="Seguridad vial">
+                Sécurité routière
             </h3>
 
-            <p data-fr="Accompagnement éducatif, éducation non formelle, éducation préscolaire et apprentissage tout au long de la vie."
-               data-ar="المواكبة التربوية، والتربية غير النظامية، والتعليم الأولي، والتعلم مدى الحياة.">
-                Accompagnement éducatif, éducation non formelle,
-                éducation préscolaire et apprentissage tout au long de la vie.
+            <p
+                data-fr="Sensibilisation des enfants et des usagers de la route aux règles de sécurité et à l’utilisation des passages piétons."
+                data-ar="تحسيس الأطفال ومستعملي الطريق بقواعد السلامة الطرقية وأهمية استعمال ممرات الراجلين."
+                data-es="Sensibilización de los niños y de los usuarios de la vía pública sobre las normas de seguridad vial y la importancia de utilizar los pasos de peatones.">
+                Sensibilisation des enfants et des usagers de la route
+                aux règles de sécurité et à l’utilisation des passages piétons.
             </p>
-
         </div>
 
-        <!-- الوجه الخلفي -->
-        <div class="flip-card-back">
-            <a href="education.html"
-               class="more-link"
-               data-fr="En savoir plus"
-               data-ar="المزيد">
-                En savoir plus
-            </a>
-        </div>
+        <!-- 3 Alphabétisation -->
+        <div class="activite-card">
+            <img src="images/alphabetisation.jpeg"
+                 alt="Alphabétisation" class="activite-image">
 
-    </div>
-
-</div>
-                <div class="activite-card">
-        
-                    <img src="images/securite-routiere.jpeg"
-     alt="Sécurité routière"
-     class="activite-image">
-        
-                    <h3
-                        data-fr="Sécurité routière"
-                        data-ar="السلامة الطرقية">
-                        Sécurité routière
-                    </h3>
-        
-                    <p
-                        data-fr="Sensibilisation des enfants et des usagers de la route aux règles de sécurité et à l’utilisation des passages piétons."
-                        data-ar="تحسيس الأطفال ومستعملي الطريق بقواعد السلامة الطرقية وأهمية استعمال ممرات الراجلين.">
-                        Sensibilisation des enfants et des usagers de la route
-                        aux règles de sécurité et à l’utilisation des passages piétons.
-                    </p>
-        
-                </div>
-        
-                <div class="activite-card">
-        
-                    <img src="images/alphabetisation.jpeg"
-     alt="Alphabétisation"
-     class="activite-image">
-        
-                    <h3
-                        data-fr="Alphabétisation"
-                        data-ar="محو الأمية">
-                        Alphabétisation
-                    </h3>
-        
-                    <p
-                        data-fr="Mise en place de programmes d’alphabétisation, de post-alphabétisation et d’éducation parentale."
-                        data-ar="تنفيذ برامج محو الأمية وما بعد محو الأمية والتربية الوالدية.">
-                        Mise en place de programmes d’alphabétisation,
-                        de post-alphabétisation et d’éducation parentale.
-                    </p>
-        
-                </div>
-        
-                <div class="activite-card">
-        
-                    <img src="images/enfance-jeunesse.jpeg"
-     alt="Enfance & Jeunesse"
-     class="activite-image">
-        
-                    <h3
-                        data-fr="Enfance & Jeunesse"
-                        data-ar="الطفولة والشباب">
-                        Enfance & Jeunesse
-                    </h3>
-        
-                    <p
-                        data-fr="Accompagnement des jeunes exposés au décrochage scolaire, réintégration éducative et lutte contre le travail des enfants."
-                        data-ar="مواكبة الشباب المهددين بالانقطاع عن الدراسة، وإعادة الإدماج التربوي، ومحاربة تشغيل الأطفال.">
-                        Accompagnement des jeunes exposés au décrochage scolaire,
-                        réintégration éducative et lutte contre le travail des enfants.
-                    </p>
-        
-                </div>
-        
-                <div class="activite-card">
-        
-                    <div class="activite-icon">👩</div>
-        
-                    <h3
-                        data-fr="Femmes & Égalité"
-                        data-ar="المرأة والمساواة">
-                        Femmes & Égalité
-                    </h3>
-        
-                    <p
-                        data-fr="Organisation de rencontres et de formations sur les droits des femmes et leur participation à la vie locale."
-                        data-ar="تنظيم لقاءات ودورات تكوينية حول حقوق المرأة ومشاركتها في تدبير الشأن المحلي.">
-                        Organisation de rencontres et de formations sur les droits
-                        des femmes et leur participation à la vie locale.
-                    </p>
-        
-                </div>
-        
-                
-<div class="activite-card flip-card">
-
-    <div class="flip-card-inner">
-
-        <!-- الوجه الأمامي -->
-        <div class="flip-card-front">
-
-           <div class="activite-icon">
-    <img src="images/actualite-taboula-1.jpeg"
-         alt="Formation & Insertion">
-</div>
-
-            <h3 data-fr="Formation & Insertion"
-                data-ar="التكوين والإدماج">
-                Formation & Insertion
+            <h3 data-fr="Alphabétisation"
+                data-ar="محو الأمية"
+                data-es="Alfabetización">
+                Alphabétisation
             </h3>
 
-            <p data-fr="Développement de projets de formation, d’insertion professionnelle et d’accompagnement vers l’emploi."
-               data-ar="تطوير مشاريع التكوين والإدماج المهني ومواكبة المستفيدين نحو الولوج إلى سوق الشغل.">
-                Développement de projets de formation, d’insertion professionnelle et d’accompagnement vers l’emploi.
+            <p
+                data-fr="Mise en place de programmes d’alphabétisation, de post-alphabétisation et d’éducation parentale."
+                data-ar="تنفيذ برامج محو الأمية وما بعد محو الأمية والتربية الوالدية."
+                data-es="Puesta en marcha de programas de alfabetización, postalfabetización y educación parental.">
+                Mise en place de programmes d’alphabétisation,
+                de post-alphabétisation et d’éducation parentale.
             </p>
-
         </div>
 
-        <!-- الوجه الخلفي -->
-        <div class="flip-card-back">
-            <a href="formation-insertion.html"
-               class="more-link"
-               data-fr="En savoir plus"
-               data-ar="المزيد">
-                En savoir plus
-            </a>
+        <!-- 4 Enfance & Jeunesse -->
+        <div class="activite-card">
+            <img src="images/enfance-jeunesse.jpeg"
+                 alt="Enfance & Jeunesse" class="activite-image">
+
+            <h3 data-fr="Enfance & Jeunesse"
+                data-ar="الطفولة والشباب"
+                data-es="Infancia y juventud">
+                Enfance & Jeunesse
+            </h3>
+
+            <p
+                data-fr="Accompagnement des jeunes exposés au décrochage scolaire, réintégration éducative et lutte contre le travail des enfants."
+                data-ar="مواكبة الشباب المهددين بالانقطاع عن الدراسة، وإعادة الإدماج التربوي، ومحاربة تشغيل الأطفال."
+                data-es="Acompañamiento de jóvenes en riesgo de abandonar los estudios, reintegración educativa y lucha contra el trabajo infantil.">
+                Accompagnement des jeunes exposés au décrochage scolaire,
+                réintégration éducative et lutte contre le travail des enfants.
+            </p>
         </div>
 
-    </div>
+        <!-- 5 Femmes & Égalité -->
+        <div class="activite-card">
+            <div class="activite-icon">👩</div>
 
-</div>
+            <h3 data-fr="Femmes & Égalité"
+                data-ar="المرأة والمساواة"
+                data-es="Mujeres e igualdad">
+                Femmes & Égalité
+            </h3>
 
-        
-            </div>
-        
-        </section>
-
-        <section id="projets">
-            <h2
-                data-fr="Nos projets"
-                data-ar="مشاريعنا">
-                Nos projets
-            </h2>
-        
-            <p class="projets-intro"
-               data-fr="L’Association Pont du Succès développe et accompagne des projets visant à répondre aux besoins éducatifs, sociaux et professionnels des enfants, des jeunes, des femmes et des publics vulnérables."
-               data-ar="تعمل جمعية جسر النجاح على تطوير ومواكبة مشاريع تستجيب للاحتياجات التربوية والاجتماعية والمهنية للأطفال والشباب والنساء والفئات الهشة.">
-                L’Association Pont du Succès développe et accompagne des projets
-                visant à répondre aux besoins éducatifs, sociaux et professionnels
-                des enfants, des jeunes, des femmes et des publics vulnérables.
+            <p
+                data-fr="Organisation de rencontres et de formations sur les droits des femmes et leur participation à la vie locale."
+                data-ar="تنظيم لقاءات ودورات تكوينية حول حقوق المرأة ومشاركتها في تدبير الشأن المحلي."
+                data-es="Organización de encuentros y formaciones sobre los derechos de las mujeres y su participación en la vida local.">
+                Organisation de rencontres et de formations sur les droits
+                des femmes et leur participation à la vie locale.
             </p>
-        
-            <div class="projets-grid">
-        
-                <div class="projet-card">
-        
-                    <span class="projet-number">01</span>
-        
-                    <h3
-                        data-fr="Éducation préscolaire"
-                        data-ar="التعليم الأولي">
-                        Éducation préscolaire
-                    </h3>
-        
-                    <p
-                        data-fr="Développer et contribuer à la mise en œuvre de programmes d’éducation préscolaire adaptés aux besoins des enfants."
-                        data-ar="تطوير والمساهمة في تنفيذ برامج للتعليم الأولي ملائمة لاحتياجات الأطفال.">
-                        Développer et contribuer à la mise en œuvre de programmes
-                        d’éducation préscolaire adaptés aux besoins des enfants.
-                    </p>
-        
-                </div>
-        
-        
-                <div class="projet-card">
-        
-                    <span class="projet-number">02</span>
-        
-                    <h3
-                        data-fr="Écoles de la Deuxième Chance"
-                        data-ar="مدارس الفرصة الثانية">
-                        Écoles de la Deuxième Chance
-                    </h3>
-        
-                    <p
-                        data-fr="Participer aux projets des Écoles de la Deuxième Chance – Nouvelle Génération et accompagner les jeunes dans leur parcours."
-                        data-ar="المساهمة في مشاريع مدارس الفرصة الثانية – الجيل الجديد ومواكبة الشباب في مسارهم التربوي والمهني.">
-                        Participer aux projets des Écoles de la Deuxième Chance –
-                        Nouvelle Génération et accompagner les jeunes dans leur parcours.
-                    </p>
-        
-                </div>
-        
-        
-                <div class="projet-card">
-        
-                    <span class="projet-number">03</span>
-        
-                    <h3
-                        data-fr="Alphabétisation"
-                        data-ar="محو الأمية">
-                        Alphabétisation
-                    </h3>
-        
-                    <p
-                        data-fr="Concevoir et mettre en œuvre des projets d’alphabétisation, de post-alphabétisation et d’apprentissage tout au long de la vie."
-                        data-ar="إعداد وتنفيذ مشاريع محو الأمية وما بعد محو الأمية والتعلم مدى الحياة.">
-                        Concevoir et mettre en œuvre des projets d’alphabétisation,
-                        de post-alphabétisation et d’apprentissage tout au long de la vie.
-                    </p>
-        
-                </div>
-        
-        
-                <div class="projet-card">
-        
-                    <span class="projet-number">04</span>
-        
-                    <h3
-                        data-fr="Accompagnement éducatif"
-                        data-ar="المواكبة التربوية">
-                        Accompagnement éducatif
-                    </h3>
-        
-                    <p
-                        data-fr="Accompagner les élèves exposés au décrochage scolaire à travers des programmes éducatifs et culturels."
-                        data-ar="مواكبة التلاميذ المهددين بالانقطاع عن الدراسة من خلال برامج تربوية وثقافية.">
-                        Accompagner les élèves exposés au décrochage scolaire
-                        à travers des programmes éducatifs et culturels.
-                    </p>
-        
-                </div>
-        
-        
-                <div class="projet-card">
-        
-                    <span class="projet-number">05</span>
-        
-                    <h3
-                        data-fr="Formation & Insertion"
-                        data-ar="التكوين والإدماج">
+        </div>
+
+        <!-- 6 Formation & Insertion -->
+        <div class="activite-card flip-card">
+            <div class="flip-card-inner">
+                <div class="flip-card-front">
+
+                    <div class="activite-icon">
+                        <img src="images/actualite-taboula-1.jpeg"
+                             alt="Formation & Insertion">
+                    </div>
+
+                    <h3 data-fr="Formation & Insertion"
+                        data-ar="التكوين والإدماج"
+                        data-es="Formación e inserción">
                         Formation & Insertion
                     </h3>
-        
+
                     <p
-                        data-fr="Développer des projets favorisant la formation, l’insertion professionnelle et l’accès à l’emploi."
-                        data-ar="تطوير مشاريع تساهم في التكوين والإدماج المهني والولوج إلى سوق الشغل.">
-                        Développer des projets favorisant la formation,
-                        l’insertion professionnelle et l’accès à l’emploi.
+                        data-fr="Développement de projets de formation, d’insertion professionnelle et d’accompagnement vers l’emploi."
+                        data-ar="تطوير مشاريع التكوين والإدماج المهني ومواكبة المستفيدين نحو الولوج إلى سوق الشغل."
+                        data-es="Desarrollo de proyectos de formación, inserción profesional y acompañamiento para acceder al empleo.">
+                        Développement de projets de formation,
+                        d’insertion professionnelle et d’accompagnement vers l’emploi.
                     </p>
-        
                 </div>
+
+                <div class="flip-card-back">
+                    <a href="formation-insertion.html" class="more-link"
+                       data-fr="En savoir plus" data-ar="المزيد"
+                       data-es="Más información">
+                        En savoir plus
+                    </a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="projets">
+
+    <h2
+        data-fr="Nos projets"
+        data-ar="مشاريعنا"
+        data-es="Nuestros proyectos">
+        Nos projets
+    </h2>
+
+    <p class="projets-intro"
+       data-fr="L’Association Pont du Succès développe et accompagne des projets visant à répondre aux besoins éducatifs, sociaux et professionnels des enfants, des jeunes, des femmes et des publics vulnérables."
+       data-ar="تعمل جمعية جسر النجاح على تطوير ومواكبة مشاريع تستجيب للاحتياجات التربوية والاجتماعية والمهنية للأطفال والشباب والنساء والفئات الهشة."
+       data-es="La Asociación Pont du Succès desarrolla y acompaña proyectos destinados a responder a las necesidades educativas, sociales y profesionales de los niños, jóvenes, mujeres y personas en situación de vulnerabilidad.">
+        L’Association Pont du Succès développe et accompagne des projets
+        visant à répondre aux besoins éducatifs, sociaux et professionnels
+        des enfants, des jeunes, des femmes et des publics vulnérables.
+    </p>
+
+    <div class="projets-grid">
+
+        <div class="projet-card">
+
+            <span class="projet-number">01</span>
+
+            <h3
+                data-fr="Éducation préscolaire"
+                data-ar="التعليم الأولي"
+                data-es="Educación preescolar">
+                Éducation préscolaire
+            </h3>
+
+            <p
+                data-fr="Développer et contribuer à la mise en œuvre de programmes d’éducation préscolaire adaptés aux besoins des enfants."
+                data-ar="تطوير والمساهمة في تنفيذ برامج للتعليم الأولي ملائمة لاحتياجات الأطفال."
+                data-es="Desarrollar y contribuir a la puesta en marcha de programas de educación preescolar adaptados a las necesidades de los niños.">
+                Développer et contribuer à la mise en œuvre de programmes
+                d’éducation préscolaire adaptés aux besoins des enfants.
+            </p>
+
+        </div>
         
         
                 <div class="projet-card">
+
+    <span class="projet-number">02</span>
+
+    <h3
+        data-fr="Écoles de la Deuxième Chance"
+        data-ar="مدارس الفرصة الثانية"
+        data-es="Escuelas de Segunda Oportunidad">
+        Écoles de la Deuxième Chance
+    </h3>
+
+    <p
+        data-fr="Participer aux projets des Écoles de la Deuxième Chance – Nouvelle Génération et accompagner les jeunes dans leur parcours."
+        data-ar="المساهمة في مشاريع مدارس الفرصة الثانية – الجيل الجديد ومواكبة الشباب في مسارهم التربوي والمهني."
+        data-es="Participar en los proyectos de las Escuelas de Segunda Oportunidad – Nueva Generación y acompañar a los jóvenes en su trayectoria.">
+        Participer aux projets des Écoles de la Deuxième Chance –
+        Nouvelle Génération et accompagner les jeunes dans leur parcours.
+    </p>
+
+</div>
+
+<div class="projet-card">
+
+    <span class="projet-number">03</span>
+
+    <h3
+        data-fr="Alphabétisation"
+        data-ar="محو الأمية"
+        data-es="Alfabetización">
+        Alphabétisation
+    </h3>
+
+    <p
+        data-fr="Concevoir et mettre en œuvre des projets d’alphabétisation, de post-alphabétisation et d’apprentissage tout au long de la vie."
+        data-ar="إعداد وتنفيذ مشاريع محو الأمية وما بعد محو الأمية والتعلم مدى الحياة."
+        data-es="Diseñar y poner en marcha proyectos de alfabetización, postalfabetización y aprendizaje a lo largo de toda la vida.">
+        Concevoir et mettre en œuvre des projets d’alphabétisation,
+        de post-alphabétisation et d’apprentissage tout au long de la vie.
+    </p>
+
+</div>
+
+<div class="projet-card">
+
+    <span class="projet-number">04</span>
+
+    <h3
+        data-fr="Accompagnement éducatif"
+        data-ar="المواكبة التربوية"
+        data-es="Acompañamiento educativo">
+        Accompagnement éducatif
+    </h3>
+
+    <p
+        data-fr="Accompagner les élèves exposés au décrochage scolaire à travers des programmes éducatifs et culturels."
+        data-ar="مواكبة التلاميذ المهددين بالانقطاع عن الدراسة من خلال برامج تربوية وثقافية."
+        data-es="Acompañar a los alumnos en riesgo de abandonar sus estudios mediante programas educativos y culturales.">
+        Accompagner les élèves exposés au décrochage scolaire
+        à travers des programmes éducatifs et culturels.
+    </p>
+
+</div>
+
+<div class="projet-card">
+
+    <span class="projet-number">05</span>
+
+    <h3
+        data-fr="Formation & Insertion"
+        data-ar="التكوين والإدماج"
+        data-es="Formación e inserción">
+        Formation & Insertion
+    </h3>
+
+    <p
+        data-fr="Développer des projets favorisant la formation, l’insertion professionnelle et l’accès à l’emploi."
+        data-ar="تطوير مشاريع تساهم في التكوين والإدماج المهني والولوج إلى سوق الشغل."
+        data-es="Desarrollar proyectos que promuevan la formación, la inserción profesional y el acceso al empleo.">
+        Développer des projets favorisant la formation,
+        l’insertion professionnelle et l’accès à l’emploi.
+    </p>
+
+</div>
         
-                    <span class="projet-number">06</span>
         
-                    <h3
-                        data-fr="Protection de l’enfance"
-                        data-ar="حماية الطفولة">
-                        Protection de l’enfance
-                    </h3>
-        
-                    <p
-                        data-fr="Contribuer à la lutte contre le travail des enfants à travers des actions de sensibilisation et des programmes adaptés."
-                        data-ar="المساهمة في محاربة تشغيل الأطفال من خلال أنشطة تحسيسية وبرامج ملائمة.">
-                        Contribuer à la lutte contre le travail des enfants
-                        à travers des actions de sensibilisation et des programmes adaptés.
-                    </p>
-        
-                </div>
-        
-            </div>
-        
-        </section>
+                <div class="projet-card">
+
+    <span class="projet-number">06</span>
+
+    <h3
+        data-fr="Protection de l’enfance"
+        data-ar="حماية الطفولة"
+        data-es="Protección de la infancia">
+        Protection de l’enfance
+    </h3>
+
+    <p
+        data-fr="Contribuer à la lutte contre le travail des enfants à travers des actions de sensibilisation et des programmes adaptés."
+        data-ar="المساهمة في محاربة تشغيل الأطفال من خلال أنشطة تحسيسية وبرامج ملائمة."
+        data-es="Contribuir a la lucha contra el trabajo infantil mediante acciones de sensibilización y programas adaptados.">
+        Contribuer à la lutte contre le travail des enfants
+        à travers des actions de sensibilisation et des programmes adaptés.
+    </p>
+
+</div>
+
+</div>
+
+</section>
        
 
 
 
         <section id="valeurs">
-            <h2
-                data-fr="Nos valeurs"
-                data-ar="قيمنا">
-                Nos valeurs
-            </h2>
-        
-            <p class="valeurs-intro"
-               data-fr="Notre association fonde son action sur des valeurs humaines, éducatives et sociales qui contribuent à un développement durable et inclusif."
-               data-ar="تقوم جمعيتنا على قيم إنسانية وتربوية واجتماعية تساهم في تحقيق تنمية مستدامة وشاملة.">
-                Notre association fonde son action sur des valeurs humaines,
-                éducatives et sociales qui contribuent à un développement durable
-                et inclusif.
-            </p>
-        
-            <div class="valeurs-grid">
-        
-                <div class="valeur-card">
-        
-                    <div class="valeur-icon">🎓</div>
-        
-                    <h3
-                        data-fr="Éducation"
-                        data-ar="التعليم">
-                        Éducation
-                    </h3>
-        
-                    <p
-                        data-fr="Favoriser l’accès à l’éducation et à l’apprentissage."
-                        data-ar="تعزيز الولوج إلى التعليم والتعلم.">
-                        Favoriser l’accès à l’éducation et à l’apprentissage.
-                    </p>
-        
-                </div>
-        
-        
-                <div class="valeur-card">
-        
-                    <div class="valeur-icon">🤝</div>
-        
-                    <h3
-                        data-fr="Solidarité"
-                        data-ar="التضامن">
-                        Solidarité
-                    </h3>
-        
-                    <p
-                        data-fr="Encourager l’entraide et la solidarité au sein de la communauté."
-                        data-ar="تشجيع التعاون والتضامن داخل المجتمع.">
-                        Encourager l’entraide et la solidarité au sein de la communauté.
-                    </p>
-        
-                </div>
-        
-        
-                <div class="valeur-card">
-        
-                    <div class="valeur-icon">🌍</div>
-        
-                    <h3
-                        data-fr="Inclusion"
-                        data-ar="الإدماج">
-                        Inclusion
-                    </h3>
-        
-                    <p
-                        data-fr="Promouvoir l’inclusion et l’égalité des chances pour tous."
-                        data-ar="تعزيز الإدماج وتكافؤ الفرص للجميع.">
-                        Promouvoir l’inclusion et l’égalité des chances pour tous.
-                    </p>
-        
-                </div>
-        
-        
-                <div class="valeur-card">
-        
-                    <div class="valeur-icon">👩</div>
-        
-                    <h3
-                        data-fr="Égalité"
-                        data-ar="المساواة">
-                        Égalité
-                    </h3>
-        
-                    <p
-                        data-fr="Valoriser les droits et la participation de chacun."
-                        data-ar="تعزيز حقوق الجميع وتشجيع مشاركة كل فرد.">
-                        Valoriser les droits et la participation de chacun.
-                    </p>
-        
-                </div>
-        
-        
-                <div class="valeur-card">
-        
-                    <div class="valeur-icon">🌱</div>
-        
-                    <h3
-                        data-fr="Développement durable"
-                        data-ar="التنمية المستدامة">
-                        Développement durable
-                    </h3>
-        
-                    <p
-                        data-fr="Contribuer à un développement respectueux de l’environnement."
-                        data-ar="المساهمة في تحقيق تنمية تحترم البيئة وتحافظ عليها.">
-                        Contribuer à un développement respectueux de l’environnement.
-                    </p>
-        
-                </div>
-        
-        
-                <div class="valeur-card">
-        
-                    <div class="valeur-icon">💙</div>
-        
-                    <h3
-                        data-fr="Engagement"
-                        data-ar="الالتزام">
-                        Engagement
-                    </h3>
-        
-                    <p
-                        data-fr="Agir concrètement au service de la communauté."
-                        data-ar="العمل بشكل ملموس لخدمة المجتمع.">
-                        Agir concrètement au service de la communauté.
-                    </p>
-        
-                </div>
-        
-            </div>
-        
-        </section>
-
-
-<section class="partners-section" id="partners">
-
-
-
-<div class="partners-heading">
-
-    <h2 data-fr="Nos partenaires"
-        data-ar="شركاؤنا">
-            Nos partenaires
-
+    <h2
+        data-fr="Nos valeurs"
+        data-ar="قيمنا"
+        data-es="Nuestros valores">
+        Nos valeurs
     </h2>
 
-    <span
-        data-fr="Association Pont du Succès pour l’Éducation et le Développement Durable"
-        data-ar="جمعية جسر النجاح للتربية والتنمية المستدامة">
-        Association Pont du Succès pour l’Éducation et le Développement Durable
-    </span>
+    <p class="valeurs-intro"
+       data-fr="Notre association fonde son action sur des valeurs humaines, éducatives et sociales qui contribuent à un développement durable et inclusif."
+       data-ar="تقوم جمعيتنا على قيم إنسانية وتربوية واجتماعية تساهم في تحقيق تنمية مستدامة وشاملة."
+       data-es="Nuestra asociación basa su labor en valores humanos, educativos y sociales que contribuyen a un desarrollo sostenible e inclusivo.">
+        Notre association fonde son action sur des valeurs humaines,
+        éducatives et sociales qui contribuent à un développement durable
+        et inclusif.
+    </p>
+
+    <div class="valeurs-grid">
+
+        <div class="valeur-card">
+
+            <div class="valeur-icon">🎓</div>
+
+            <h3
+                data-fr="Éducation"
+                data-ar="التعليم"
+                data-es="Educación">
+                Éducation
+            </h3>
+
+            <p
+                data-fr="Favoriser l’accès à l’éducation et à l’apprentissage."
+                data-ar="تعزيز الولوج إلى التعليم والتعلم."
+                data-es="Promover el acceso a la educación y al aprendizaje.">
+                Favoriser l’accès à l’éducation et à l’apprentissage.
+            </p>
+
+        </div>
+
+        <div class="valeur-card">
+
+            <div class="valeur-icon">🤝</div>
+
+            <h3
+                data-fr="Solidarité"
+                data-ar="التضامن"
+                data-es="Solidaridad">
+                Solidarité
+            </h3>
+
+            <p
+                data-fr="Encourager l’entraide et la solidarité au sein de la communauté."
+                data-ar="تشجيع التعاون والتضامن داخل المجتمع."
+                data-es="Fomentar la ayuda mutua y la solidaridad dentro de la comunidad.">
+                Encourager l’entraide et la solidarité au sein de la communauté.
+            </p>
+
+        </div>
+
+        <div class="valeur-card">
+
+            <div class="valeur-icon">🌍</div>
+
+            <h3
+                data-fr="Inclusion"
+                data-ar="الإدماج"
+                data-es="Inclusión">
+                Inclusion
+            </h3>
+
+            <p
+                data-fr="Promouvoir l’inclusion et l’égalité des chances pour tous."
+                data-ar="تعزيز الإدماج وتكافؤ الفرص للجميع."
+                data-es="Promover la inclusión y la igualdad de oportunidades para todos.">
+                Promouvoir l’inclusion et l’égalité des chances pour tous.
+            </p>
+
+        </div>
+
+        <div class="valeur-card">
+
+            <div class="valeur-icon">👩</div>
+
+            <h3
+                data-fr="Égalité"
+                data-ar="المساواة"
+                data-es="Igualdad">
+                Égalité
+            </h3>
+
+            <p
+                data-fr="Valoriser les droits et la participation de chacun."
+                data-ar="تعزيز حقوق الجميع وتشجيع مشاركة كل فرد."
+                data-es="Valorar los derechos y la participación de cada persona.">
+                Valoriser les droits et la participation de chacun.
+            </p>
+
+        </div>
+        
+        
+                <div class="valeur-card">
+
+    <div class="valeur-icon">🌱</div>
+
+    <h3
+        data-fr="Développement durable"
+        data-ar="التنمية المستدامة"
+        data-es="Desarrollo sostenible">
+        Développement durable
+    </h3>
+
+    <p
+        data-fr="Contribuer à un développement respectueux de l’environnement."
+        data-ar="المساهمة في تحقيق تنمية تحترم البيئة وتحافظ عليها."
+        data-es="Contribuir a un desarrollo respetuoso con el medio ambiente.">
+        Contribuer à un développement respectueux de l’environnement.
+    </p>
 
 </div>
 
+<div class="valeur-card">
 
-    
-<div class="partners-slider">
+    <div class="valeur-icon">💙</div>
 
-    <div class="partners-track">
+    <h3
+        data-fr="Engagement"
+        data-ar="الالتزام"
+        data-es="Compromiso">
+        Engagement
+    </h3>
 
-        <!-- المجموعة الأولى -->
-        <div class="partners-group">
-            <div class="partner-logo">
-                <img src="images/akadimia.png" alt="Académie régionale">
-            </div>
-
-            <div class="partner-logo">
-                <img src="images/jamaa.jfif" alt="Commune de Tétouan">
-            </div>
-
-            <div class="partner-logo">
-                <img src="images/taalim.jfif" alt="Ministère de l'Éducation">
-            </div>
-
-            <div class="partner-logo">
-                <img src="images/taawen 2.jfif" alt="Entraide Nationale">
-            </div>
-        </div>
-
-        <!-- المجموعة الثانية المكررة للحركة المتواصلة -->
-        <div class="partners-group" aria-hidden="true">
-            <div class="partner-logo">
-                <img src="images/akadimia.png" alt="">
-            </div>
-
-            <div class="partner-logo">
-                <img src="images/jamaa.jfif" alt="">
-            </div>
-
-            <div class="partner-logo">
-                <img src="images/taalim.jfif" alt="">
-            </div>
-
-            <div class="partner-logo">
-                <img src="images/taawen 2.jfif" alt="">
-            </div>
-        </div>
-
-    </div>
+    <p
+        data-fr="Agir concrètement au service de la communauté."
+        data-ar="العمل بشكل ملموس لخدمة المجتمع."
+        data-es="Actuar de manera concreta al servicio de la comunidad.">
+        Agir concrètement au service de la communauté.
+    </p>
 
 </div>
 
+</div>
 
 </section>
 
 
-        <section id="contact">
-            <h2
-                data-fr="Contactez-nous"
-                data-ar="اتصل بنا">
-                Contactez-nous
-            </h2>
-        
-            <p class="contact-intro"
-               data-fr="Pour toute demande d’information, de partenariat ou de collaboration, vous pouvez nous contacter."
-               data-ar="لأي استفسار أو طلب شراكة أو تعاون، يمكنكم التواصل معنا.">
-                Pour toute demande d’information, de partenariat ou de collaboration,
-                vous pouvez nous contacter.
-            </p>
-        
-        
-            <div class="contact-content">
-        
-        
-               <div class="contact-card contact-info-card">
+<section class="partners-section" id="partners">
 
-    <h3>Association Pont du Succès</h3>
+    <div class="partners-heading">
 
-    <div class="info-row">
+        <h2
+            data-fr="Nos partenaires"
+            data-ar="شركاؤنا"
+            data-es="Nuestros socios">
+            Nos partenaires
+        </h2>
 
-        <div class="info-icon">📍</div>
+        <span
+            data-fr="Association Pont du Succès pour l’Éducation et le Développement Durable"
+            data-ar="جمعية جسر النجاح للتربية والتنمية المستدامة"
+            data-es="Asociación Puente del Éxito para la Educación y el Desarrollo Sostenible">
+            Association Pont du Succès pour l’Éducation et le Développement Durable
+        </span>
 
-        <div class="info-content">
-            <div class="info-title">Adresse :</div>
+    </div>
 
-            <div class="info-value">
-                Siège : Avenue Riyad, Rue Al-Harrab,<br>
-                Tétouan, Maroc
+    <div class="partners-slider">
+
+        <div class="partners-track">
+
+            <!-- المجموعة الأولى -->
+            <div class="partners-group">
+
+                <div class="partner-logo">
+                    <img src="images/akadimia.png" alt="Académie régionale">
+                </div>
+
+                <div class="partner-logo">
+                    <img src="images/jamaa.jfif" alt="Commune de Tétouan">
+                </div>
+
+                <div class="partner-logo">
+                    <img src="images/taalim.jfif" alt="Ministère de l'Éducation">
+                </div>
+
+                <div class="partner-logo">
+                    <img src="images/taawen 2.jfif" alt="Entraide Nationale">
+                </div>
+
             </div>
+
+            <!-- المجموعة الثانية المكررة للحركة المتواصلة -->
+            <div class="partners-group" aria-hidden="true">
+
+                <div class="partner-logo">
+                    <img src="images/akadimia.png" alt="">
+                </div>
+
+                <div class="partner-logo">
+                    <img src="images/jamaa.jfif" alt="">
+                </div>
+
+                <div class="partner-logo">
+                    <img src="images/taalim.jfif" alt="">
+                </div>
+
+                <div class="partner-logo">
+                    <img src="images/taawen 2.jfif" alt="">
+                </div>
+
+            </div>
+
         </div>
 
     </div>
 
+</section>
 
-    <div class="info-row">
+        <section id="contact">
 
-        <div class="info-icon">✉️</div>
+    <h2
+        data-fr="Contactez-nous"
+        data-ar="اتصل بنا"
+        data-es="Contáctenos">
+        Contactez-nous
+    </h2>
 
-        <div class="info-content">
-            <div class="info-title">Email :</div>
-
-            <a class="info-value"
-               href="mailto:info.pontsucces@gmail.com">
-                info.pontsucces@gmail.com
-            </a>
-        </div>
-
-    </div>
-
-
-    <div class="info-row">
-
-        <div class="info-icon">📞</div>
-
-        <div class="info-content">
-            <div class="info-title">Téléphone :</div>
-
-            <a class="info-value"
-               href="tel:+212643782024">
-                +212 643 78 20 24
-            </a>
-        </div>
-
-    </div>
-
-</div>
-        
-        
-        
-                <div class="contact-card contact-action-card">
-
-    <h3
-        data-fr="Nous contacter"
-        data-ar="تواصل معنا">
-        Nous contacter
-    </h3>
-
-    <p
-        class="contact-action-text"
-        data-fr="Vous souhaitez collaborer avec notre association, proposer un projet ou établir un partenariat ?"
-        data-ar="هل ترغبون في التعاون مع جمعيتنا، أو اقتراح مشروع، أو إقامة شراكة؟">
-        Vous souhaitez collaborer avec notre association,
-        proposer un projet ou établir un partenariat ?
+    <p class="contact-intro"
+       data-fr="Pour toute demande d’information, de partenariat ou de collaboration, vous pouvez nous contacter."
+       data-ar="لأي استفسار أو طلب شراكة أو تعاون، يمكنكم التواصل معنا."
+       data-es="Para cualquier consulta, solicitud de colaboración o propuesta de colaboración, pueden ponerse en contacto con nosotros.">
+        Pour toute demande d’information, de partenariat ou de collaboration,
+        vous pouvez nous contacter.
     </p>
 
-    
-<div class="contact-actions">
+    <div class="contact-content">
 
-    <!-- EMAIL -->
-    <a href="mailto:info.pontsucces@gmail.com"
-       class="contact-link email-link"
-       target="_blank">
+        <div class="contact-card contact-info-card">
 
-        <span class="contact-icon">✉</span>
-        <span class="contact-label"
-              data-fr="Envoyer un email"
-              data-ar="إرسال بريد إلكتروني">Envoyer un email</span>
-        <span class="contact-arrow">›</span>
-    </a>
+            <h3
+                data-fr="Association Pont du Succès"
+                data-ar="جمعية جسر النجاح"
+                data-es="Asociación Puente del Éxito">
+                Association Pont du Succès
+            </h3>
 
-    <!-- WHATSAPP -->
-    <a href="https://wa.me/212643782024"
-       class="contact-link whatsapp-link"
-       target="_blank"
-       rel="noopener noreferrer">
+            <div class="info-row">
 
-        <span class="contact-icon">
-    <svg viewBox="0 0 448 512" width="26" height="26"
-         xmlns="http://www.w3.org/2000/svg">
-        <path fill="white" d="M380.9 97.1C339 55.1 283.2 32 223.9 32 101.5 32 1.9 131.5 1.9 253.9c0 39.1 10.2 77.3 29.6 111L0 480l118.4-31.1c32.6 17.8 69.4 27.2 106.3 27.2h.1c122.3 0 222-99.6 222-222 0-59.3-23.1-115.1-65-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-70.2 18.4 18.7-68.4-4.4-7C49.8 322.4 40 288.3 40 253.9 40 152.5 122.5 70 224 70c49.2 0 95.5 19.2 130.3 54.1s54 81.1 54 130.4c-.1 101.4-82.6 184.2-184.4 184.2zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8s-14.3 18-17.6 21.8c-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.2.9-6-.5-8.8s-12.5-30.1-17.1-41.2c-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2s-9.7 1.4-14.8 6.9c-5.1 5.5-19.4 19-19.4 46.3s19.9 53.7 22.6 57.4c2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.7z"/>
-    </svg>
-</span>
-        <span class="contact-label"
-              data-fr="WhatsApp"
-              data-ar="واتساب">WhatsApp</span>
-        <span class="contact-arrow">›</span>
-    </a>
+                <div class="info-icon">📍</div>
+
+                <div class="info-content">
+
+                    <div class="info-title"
+                         data-fr="Adresse :"
+                         data-ar="العنوان:"
+                         data-es="Dirección:">
+                        Adresse :
+                    </div>
+
+                    <div class="info-value">
+                        <span
+                            data-fr="Siège : Avenue Riyad, Rue Al-Harrab,"
+                            data-ar="المقر: شارع الرياض، زنقة الحراب،"
+                            data-es="Sede: Avenida Riyad, calle Al-Harrab,">
+                            Siège : Avenue Riyad, Rue Al-Harrab,
+                        </span>
+                        <br>
+                        <span
+                            data-fr="Tétouan, Maroc"
+                            data-ar="تطوان، المغرب"
+                            data-es="Tetuán, Marruecos">
+                            Tétouan, Maroc
+                        </span>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="info-row">
+
+                <div class="info-icon">✉️</div>
+
+                <div class="info-content">
+
+                    <div class="info-title"
+                         data-fr="Email :"
+                         data-ar="البريد الإلكتروني:"
+                         data-es="Correo electrónico:">
+                        Email :
+                    </div>
+
+                    <a class="info-value"
+                       href="mailto:info.pontsucces@gmail.com">
+                        info.pontsucces@gmail.com
+                    </a>
+
+                </div>
+            </div>
+
+            <div class="info-row">
+
+                <div class="info-icon">📞</div>
+
+                <div class="info-content">
+
+                    <div class="info-title"
+                         data-fr="Téléphone :"
+                         data-ar="الهاتف:"
+                         data-es="Teléfono:">
+                        Téléphone :
+                    </div>
+
+                    <a class="info-value"
+                       href="tel:+212643782024">
+                        +212 643 78 20 24
+                    </a>
+
+                </div>
+            </div>
+
+        </div>
+
+        <div class="contact-card contact-action-card">
+
+            <h3
+                data-fr="Nous contacter"
+                data-ar="تواصل معنا"
+                data-es="Contáctenos">
+                Nous contacter
+            </h3>
+
+            <p
+                class="contact-action-text"
+                data-fr="Vous souhaitez collaborer avec notre association, proposer un projet ou établir un partenariat ?"
+                data-ar="هل ترغبون في التعاون مع جمعيتنا، أو اقتراح مشروع، أو إقامة شراكة؟"
+                data-es="¿Desean colaborar con nuestra asociación, proponer un proyecto o establecer una alianza?">
+                Vous souhaitez collaborer avec notre association,
+                proposer un projet ou établir un partenariat ?
+            </p>
+
+            <div class="contact-actions">
+
+                <!-- EMAIL -->
+                <a href="mailto:info.pontsucces@gmail.com"
+                   class="contact-link email-link"
+                   target="_blank">
+
+                    <span class="contact-icon">✉</span>
+
+                    <span class="contact-label"
+                          data-fr="Envoyer un email"
+                          data-ar="إرسال بريد إلكتروني"
+                          data-es="Enviar un correo electrónico">
+                        Envoyer un email
+                    </span>
+
+                    <span class="contact-arrow">›</span>
+                </a>
+
+                <!-- WHATSAPP -->
+                <a href="https://wa.me/212643782024"
+                   class="contact-link whatsapp-link"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    <span class="contact-icon">
+                        <svg viewBox="0 0 448 512" width="26" height="26"
+                             xmlns="http://www.w3.org/2000/svg">
+                            <path fill="white" d="M380.9 97.1C339 55.1 283.2 32 223.9 32 101.5 32 1.9 131.5 1.9 253.9c0 39.1 10.2 77.3 29.6 111L0 480l118.4-31.1c32.6 17.8 69.4 27.2 106.3 27.2h.1c122.3 0 222-99.6 222-222 0-59.3-23.1-115.1-65-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-70.2 18.4 18.7-68.4-4.4-7C49.8 322.4 40 288.3 40 253.9 40 152.5 122.5 70 224 70c49.2 0 95.5 19.2 130.3 54.1s54 81.1 54 130.4c-.1 101.4-82.6 184.2-184.4 184.2zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8s-14.3 18-17.6 21.8c-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 10.6-21.2.9-6-.5-8.8s-12.5-30.1-17.1-41.2c-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2s-9.7 1.4-14.8 6.9c-5.1 5.5-19.4 19-19.4 46.3s19.9 53.7 22.6 57.4c2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.7z"/>
+                        </svg>
+                    </span>
+
+                    <span class="contact-label"
+                          data-fr="WhatsApp"
+                          data-ar="واتساب"
+                          data-es="WhatsApp">
+                        WhatsApp
+                    </span>
+
+                    <span class="contact-arrow">›</span>
+                </a>
 
     <!-- FACEBOOK -->
-    <a href="https://www.facebook.com/profile.php?id=61594294989818"
-       class="contact-link facebook-link"
-       target="_blank"
-       rel="noopener noreferrer">
+<a href="https://www.facebook.com/profile.php?id=61594294989818"
+   class="contact-link facebook-link"
+   target="_blank"
+   rel="noopener noreferrer">
 
-        <span class="contact-icon">f</span>
-        <span class="contact-label"
-              data-fr="Facebook"
-              data-ar="فيسبوك">Facebook</span>
-        <span class="contact-arrow">›</span>
-    </a>
+    <span class="contact-icon">f</span>
 
-    <!-- INSTAGRAM -->
-    <a href="https://www.instagram.com/pont_du_succes/"
-       class="contact-link instagram-link"
-       target="_blank"
-       rel="noopener noreferrer">
+    <span class="contact-label"
+          data-fr="Facebook"
+          data-ar="فيسبوك"
+          data-es="Facebook">
+        Facebook
+    </span>
 
-       <span class="contact-icon">
-    <svg viewBox="0 0 24 24" width="26" height="26"
-         fill="none" stroke="white" stroke-width="2"
-         xmlns="http://www.w3.org/2000/svg">
-        <rect x="3" y="3" width="18" height="18" rx="5"/>
-        <circle cx="12" cy="12" r="4"/>
-        <circle cx="17.5" cy="6.5" r="1" fill="white" stroke="none"/>
-    </svg>
-</span>
-        <span class="contact-label"
-              data-fr="Instagram"
-              data-ar="إنستغرام">Instagram</span>
-        <span class="contact-arrow">›</span>
-    </a>
+    <span class="contact-arrow">›</span>
+</a>
 
-    <!-- LINKEDIN -->
-    <a href="https://www.linkedin.com/company/association-pont-du-succ%C3%A8s-t%C3%A9touan/"
-       class="contact-link linkedin-link"
-       target="_blank"
-       rel="noopener noreferrer">
+<!-- INSTAGRAM -->
+<a href="https://www.instagram.com/pont_du_succes/"
+   class="contact-link instagram-link"
+   target="_blank"
+   rel="noopener noreferrer">
 
-        <span class="contact-icon">in</span>
-        <span class="contact-label"
-              data-fr="LinkedIn"
-              data-ar="لينكدإن">LinkedIn</span>
-        <span class="contact-arrow">›</span>
-    </a>
+    <span class="contact-icon">
+        <svg viewBox="0 0 24 24" width="26" height="26"
+             fill="none" stroke="white" stroke-width="2"
+             xmlns="http://www.w3.org/2000/svg">
+            <rect x="3" y="3" width="18" height="18" rx="5"/>
+            <circle cx="12" cy="12" r="4"/>
+            <circle cx="17.5" cy="6.5" r="1"
+                    fill="white" stroke="none"/>
+        </svg>
+    </span>
+
+    <span class="contact-label"
+          data-fr="Instagram"
+          data-ar="إنستغرام"
+          data-es="Instagram">
+        Instagram
+    </span>
+
+    <span class="contact-arrow">›</span>
+</a>
+
+<!-- LINKEDIN -->
+<a href="https://www.linkedin.com/company/association-pont-du-succ%C3%A8s-t%C3%A9touan/"
+   class="contact-link linkedin-link"
+   target="_blank"
+   rel="noopener noreferrer">
+
+    <span class="contact-icon">in</span>
+
+    <span class="contact-label"
+          data-fr="LinkedIn"
+          data-ar="لينكدإن"
+          data-es="LinkedIn">
+        LinkedIn
+    </span>
+
+    <span class="contact-arrow">›</span>
+</a>
 
 </div>
 
-
 </div>
-        
-        </section>
-    </main>
+
+</section>
+</main>
 
 <!-- ACTUALITE MODAL - VISITE OIM -->
 
@@ -1513,11 +1676,11 @@
                 aria-label="Fermer">
             &times;
         </button>
+
         <h2
             data-fr="Visite d’une délégation de l’Organisation internationale pour les migrations (OIM) au Centre de la Deuxième Chance – Nouvelle Génération « Ahmed Ajzoul » à Tétouan"
-            data-ar="
-زيارة وفد المنظمة الدولية للهجرة لمركز الفرصة الثانية – الجيل الجديد «أحمد أجزول» بتطوان
-">
+            data-ar="زيارة وفد المنظمة الدولية للهجرة لمركز الفرصة الثانية – الجيل الجديد «أحمد أجزول» بتطوان"
+            data-es="Visita de una delegación de la Organización Internacional para las Migraciones (OIM) al Centro de Segunda Oportunidad – Nueva Generación «Ahmed Ajzoul» en Tetuán">
             Visite d’une délégation de l’Organisation internationale pour les migrations (OIM) au Centre de la Deuxième Chance – Nouvelle Génération « Ahmed Ajzoul » à Tétouan
         </h2>
 
@@ -1540,54 +1703,63 @@
         <div class="taboula-description">
 
             <h3 data-fr="Communiqué de presse"
-                data-ar="بلاغ صحفي">
+                data-ar="بلاغ صحفي"
+                data-es="Comunicado de prensa">
                 Communiqué de presse
             </h3>
 
             <p data-fr="Tétouan, le 20 novembre 2026."
-               data-ar="تطوان، في 20 نونبر 2026.">
+               data-ar="تطوان، في 20 نونبر 2026."
+               data-es="Tetuán, 20 de noviembre de 2026.">
                 Tétouan, le 20 novembre 2026.
             </p>
 
             <p
                 data-fr="Le Centre de la Deuxième Chance – Nouvelle Génération « Ahmed Ajzoul », situé au quartier An-Nassim à Tétouan, a accueilli une délégation de l’Organisation internationale pour les migrations au Maroc (OIM), dans le cadre du renforcement de la coopération, du partenariat et de l’échange d’expertises dans les domaines de l’inclusion éducative, sociale et économique des jeunes."
-                data-ar="في إطار تعزيز علاقات التعاون والشراكة وتبادل الخبرات في مجالات الإدماج التربوي والاجتماعي والاقتصادي للشباب، استقبل مركز الفرصة الثانية – الجيل الجديد «أحمد أجزول» بحي النسيم بمدينة تطوان وفداً عن المنظمة الدولية للهجرة بالمغرب (OIM).">
+                data-ar="في إطار تعزيز علاقات التعاون والشراكة وتبادل الخبرات في مجالات الإدماج التربوي والاجتماعي والاقتصادي للشباب، استقبل مركز الفرصة الثانية – الجيل الجديد «أحمد أجزول» بحي النسيم بمدينة تطوان وفداً عن المنظمة الدولية للهجرة بالمغرب (OIM)."
+                data-es="El Centro de Segunda Oportunidad – Nueva Generación «Ahmed Ajzoul», situado en el barrio An-Nassim de Tetuán, recibió a una delegación de la Organización Internacional para las Migraciones en Marruecos (OIM), en el marco del fortalecimiento de la cooperación, las alianzas y el intercambio de experiencias en los ámbitos de la inclusión educativa, social y económica de los jóvenes.">
                 Le Centre Ahmed Ajzoul a accueilli une délégation de l’OIM au Maroc.
             </p>
 
             <p
                 data-fr="Le centre est géré par l’Association Pont du Succès pour l’Éducation et le Développement Durable, en partenariat avec la Direction provinciale du ministère de l’Éducation nationale, du Préscolaire et des Sports, ainsi que la Commune de Tétouan."
-                data-ar="ويسهر على تدبير وتسيير المركز جمعية جسر النجاح للتربية والتنمية المستدامة، بشراكة مع المديرية الإقليمية لوزارة التربية الوطنية والتعليم الأولي والتكوين المهني والتأهيل وجماعة تطوان.">
+                data-ar="ويسهر على تدبير وتسيير المركز جمعية جسر النجاح للتربية والتنمية المستدامة، بشراكة مع المديرية الإقليمية لوزارة التربية الوطنية والتعليم الأولي والتكوين المهني والتأهيل وجماعة تطوان."
+                data-es="El centro está gestionado por la Asociación Puente del Éxito para la Educación y el Desarrollo Sostenible, en colaboración con la Dirección Provincial del Ministerio de Educación Nacional, Educación Preescolar y Deportes, así como con el Ayuntamiento de Tetuán.">
                 Le centre est géré par l’Association Pont du Succès en partenariat avec les institutions concernées.
             </p>
 
             <p
                 data-fr="La délégation était composée de M. Hicham Hassnaoui, responsable national de la gouvernance migratoire et des projets d’inclusion socio-économique et coordinateur des relations avec les partenaires, et de Mme Mouna Bennour, coordinatrice du département Migration, Gouvernance et Développement auprès de l’OIM au Maroc. La visite s’est déroulée en présence de la vice-présidente de la Commune de Tétouan et des membres du bureau de l’association."
-                data-ar="وضم الوفد الزائر السيد هشام الحسناوي، المسؤول الوطني لحكامة الهجرة ومشاريع الإدماج الاجتماعي والاقتصادي ومنسق العلاقات مع الشركاء، والسيدة منى بنور، منسقة قسم الهجرة والحوكمة والتنمية لدى المنظمة الدولية للهجرة بالمغرب، وذلك بحضور نائبة رئيس جماعة تطوان وأعضاء المكتب المسير للجمعية.">
+                data-ar="وضم الوفد الزائر السيد هشام الحسناوي، المسؤول الوطني لحكامة الهجرة ومشاريع الإدماج الاجتماعي والاقتصادي ومنسق العلاقات مع الشركاء، والسيدة منى بنور، منسقة قسم الهجرة والحوكمة والتنمية لدى المنظمة الدولية للهجرة بالمغرب، وذلك بحضور نائبة رئيس جماعة تطوان وأعضاء المكتب المسير للجمعية."
+                data-es="La delegación estuvo integrada por el Sr. Hicham Hassnaoui, responsable nacional de gobernanza migratoria y de proyectos de inclusión socioeconómica, y coordinador de las relaciones con los socios, y por la Sra. Mouna Bennour, coordinadora del Departamento de Migración, Gobernanza y Desarrollo de la OIM en Marruecos. La visita tuvo lugar en presencia de la vicepresidenta del Ayuntamiento de Tetuán y de los miembros de la junta directiva de la asociación.">
                 La délégation comprenait des responsables de l’OIM au Maroc et des représentants locaux.
             </p>
 
             <p
                 data-fr="Au cours de cette visite de terrain, la délégation a effectué une tournée dans les différentes installations du centre social Ahmed Ajzoul et ses ateliers de formation. Elle a pu découvrir les programmes éducatifs et professionnels destinés aux adolescents et aux jeunes en situation de décrochage scolaire, notamment les filières de couture et de coiffure pour hommes, ainsi que les programmes d’accompagnement éducatif, de développement des compétences de vie et de soutien psychosocial."
-                data-ar="وخلال هذه الزيارة الميدانية، قام الوفد بجولة تفقدية لمختلف مرافق المركز الاجتماعي «أحمد أجزول» وورشاته التكوينية، حيث اطلع عن كثب على سير البرامج التربوية والتكوينية الموجهة لليافعين والشباب المنقطعين عن الدراسة، لا سيما في الشعب المهنية المعتمدة بالمركز، ومن بينها الفصالة والخياطة وحلاقة الذكور، فضلاً عن برامج المواكبة التربوية وتنمية المهارات الحياتية والدعم النفسي والاجتماعي.">
+                data-ar="وخلال هذه الزيارة الميدانية، قام الوفد بجولة تفقدية لمختلف مرافق المركز الاجتماعي «أحمد أجزول» وورشاته التكوينية، حيث اطلع عن كثب على سير البرامج التربوية والتكوينية الموجهة لليافعين والشباب المنقطعين عن الدراسة، لا سيما في الشعب المهنية المعتمدة بالمركز، ومن بينها الفصالة والخياطة وحلاقة الذكور، فضلاً عن برامج المواكبة التربوية وتنمية المهارات الحياتية والدعم النفسي والاجتماعي."
+                data-es="Durante esta visita sobre el terreno, la delegación recorrió las distintas instalaciones del centro social Ahmed Ajzoul y sus talleres de formación. Asimismo, conoció los programas educativos y profesionales destinados a adolescentes y jóvenes que han abandonado los estudios, especialmente los cursos de corte y confección y peluquería masculina, así como los programas de acompañamiento educativo, desarrollo de habilidades para la vida y apoyo psicosocial.">
                 La délégation a visité les ateliers et découvert les programmes de formation et d’accompagnement.
             </p>
 
             <p
                 data-fr="La rencontre a également été l’occasion de présenter l’expérience de l’Association Pont du Succès dans la gestion des centres de la Deuxième Chance – Nouvelle Génération, ainsi que les mécanismes de coordination institutionnelle entre l’association, le secteur de tutelle et la Commune de Tétouan. Cette coordination vise à garantir un environnement éducatif et de formation inclusif, adapté aux besoins des bénéficiaires et facilitant leur intégration socio-économique."
-                data-ar="كما شكل اللقاء مناسبة لتقديم عرض مفصل حول تجربة جمعية جسر النجاح للتربية والتنمية المستدامة في تدبير مراكز الفرصة الثانية – الجيل الجديد، واستعراض آليات التنسيق المؤسساتي التي تجمع الجمعية بالقطاع الوصي والجماعة الترابية لتطوان، بما يضمن توفير بيئة تربوية وتكوينية دامجة تستجيب لحاجيات الفئات المستهدفة وتيسر اندماجها في المحيط السوسيو اقتصادي.">
+                data-ar="كما شكل اللقاء مناسبة لتقديم عرض مفصل حول تجربة جمعية جسر النجاح للتربية والتنمية المستدامة في تدبير مراكز الفرصة الثانية – الجيل الجديد، واستعراض آليات التنسيق المؤسساتي التي تجمع الجمعية بالقطاع الوصي والجماعة الترابية لتطوان، بما يضمن توفير بيئة تربوية وتكوينية دامجة تستجيب لحاجيات الفئات المستهدفة وتيسر اندماجها في المحيط السوسيو اقتصادي."
+                data-es="El encuentro también permitió presentar la experiencia de la Asociación Puente del Éxito en la gestión de los centros de Segunda Oportunidad – Nueva Generación, así como los mecanismos de coordinación institucional entre la asociación, el sector responsable y el Ayuntamiento de Tetuán. Esta coordinación tiene como objetivo garantizar un entorno educativo y formativo inclusivo, adaptado a las necesidades de los beneficiarios y que facilite su integración socioeconómica.">
                 La rencontre a permis de présenter l’expérience de l’association et les mécanismes de coordination institutionnelle.
             </p>
 
             <p
                 data-fr="De leur côté, les responsables de l’OIM ont salué les efforts déployés au niveau local, ainsi que la qualité des infrastructures et de l’encadrement éducatif et professionnel proposés par le centre. Ils ont souligné l’importance de l’approche participative entre la société civile, les secteurs gouvernementaux et les collectivités territoriales pour la réussite des projets d’inclusion socio-économique des jeunes et le renforcement de la gouvernance locale."
-                data-ar="ومن جهتهم، نوه مسؤولو المنظمة الدولية للهجرة بالمجهودات المبذولة على المستوى المحلي، وبجودة البنية التحتية والتأطير التربوي والمهني الذي يوفره المركز، مؤكدين أهمية المقاربة التشاركية بين المجتمع المدني والقطاعات الحكومية والجماعات الترابية في إنجاح مشاريع الإدماج السوسيو اقتصادي للشباب وتعزيز الحكامة المحلية.">
+                data-ar="ومن جهتهم، نوه مسؤولو المنظمة الدولية للهجرة بالمجهودات المبذولة على المستوى المحلي، وبجودة البنية التحتية والتأطير التربوي والمهني الذي يوفره المركز، مؤكدين أهمية المقاربة التشاركية بين المجتمع المدني والقطاعات الحكومية والجماعات الترابية في إنجاح مشاريع الإدماج السوسيو اقتصادي للشباب وتعزيز الحكامة المحلية."
+                data-es="Por su parte, los responsables de la OIM valoraron los esfuerzos realizados a nivel local, así como la calidad de las infraestructuras y del acompañamiento educativo y profesional que ofrece el centro. También destacaron la importancia de un enfoque participativo entre la sociedad civil, los sectores gubernamentales y las administraciones territoriales para garantizar el éxito de los proyectos de inclusión socioeconómica de los jóvenes y fortalecer la gobernanza local.">
                 Les responsables de l’OIM ont salué les efforts locaux et la qualité de l’encadrement proposé par le centre.
             </p>
 
             <p
                 data-fr="La visite s’est achevée par la confirmation d’une volonté commune d’explorer de nouvelles perspectives de coopération et de développer des initiatives conjointes en faveur de l’inclusion professionnelle et sociale des jeunes dans la région en général et dans la ville de Tétouan en particulier."
-                data-ar="واختُتمت الزيارة بالتأكيد على الرغبة المشتركة في استكشاف آفاق جديدة للتعاون وتطوير مبادرات مشتركة تدعم الإدماج المهني والاجتماعي للشباب بالجهة بصفة عامة وبمدينة تطوان بصفة خاصة.">
+                data-ar="واختُتمت الزيارة بالتأكيد على الرغبة المشتركة في استكشاف آفاق جديدة للتعاون وتطوير مبادرات مشتركة تدعم الإدماج المهني والاجتماعي للشباب بالجهة بصفة عامة وبمدينة تطوان بصفة خاصة."
+                data-es="La visita concluyó con la reafirmación de la voluntad común de explorar nuevas perspectivas de cooperación y desarrollar iniciativas conjuntas en favor de la inclusión profesional y social de los jóvenes en la región en general y en la ciudad de Tetuán en particular.">
                 La visite s’est conclue par la volonté commune de développer de nouvelles initiatives de coopération.
             </p>
 
@@ -1611,7 +1783,8 @@
 
         <h2
             data-fr="Coordination de terrain au collège Mohamed Abed Aljabri à Tétouan"
-            data-ar="تنسيق ميداني بالثانوية الإعدادية محمد عابد الجابري بتطوان">
+            data-ar="تنسيق ميداني بالثانوية الإعدادية محمد عابد الجابري بتطوان"
+            data-es="Coordinación sobre el terreno en el colegio Mohamed Abed Aljabri de Tetuán">
             تنسيق ميداني بالثانوية الإعدادية محمد عابد الجابري بتطوان
         </h2>
 
@@ -1633,73 +1806,85 @@
 
             <h3
                 data-fr="Communiqué – Réunion de coordination"
-                data-ar="بلاغ حول اللقاء التنسيقي">
+                data-ar="بلاغ حول اللقاء التنسيقي"
+                data-es="Comunicado – Reunión de coordinación">
                 بلاغ حول اللقاء التنسيقي
             </h3>
 
             <p
                 data-fr="Tétouan, le samedi 21 novembre 2026. Dans le cadre de la mise en œuvre de la convention de partenariat conclue le 19 août 2026 (n° ENF/NG/2026/13) entre l’Association Pont du Succès pour l’Éducation et le Développement Durable de Tétouan et la Direction provinciale du ministère de l’Éducation nationale, du Préscolaire et des Sports à Tétouan, une réunion de coordination s’est tenue au collège Mohamed Abed Aljabri."
-                data-ar="تطوان، يوم السبت 21 نونبر 2026. في إطار تفعيل مقتضيات اتفاقية الشراكة المبرمة بتاريخ 19 غشت 2026 (رقم ENF/NG/2026/13) بين جمعية جسر النجاح للتربية والتنمية المستدامة بتطوان والمديرية الإقليمية لوزارة التربية الوطنية والتعليم الأولي والتكوين المهني والتأهيل بتطوان، عُقد لقاء تنسيقي بمؤسسة الثانوية الإعدادية محمد عابد الجابري.">
+                data-ar="تطوان، يوم السبت 21 نونبر 2026. في إطار تفعيل مقتضيات اتفاقية الشراكة المبرمة بتاريخ 19 غشت 2026 (رقم ENF/NG/2026/13) بين جمعية جسر النجاح للتربية والتنمية المستدامة بتطوان والمديرية الإقليمية لوزارة التربية الوطنية والتعليم الأولي والتكوين المهني والتأهيل بتطوان، عُقد لقاء تنسيقي بمؤسسة الثانوية الإعدادية محمد عابد الجابري."
+                data-es="Tetuán, sábado 21 de noviembre de 2026. En el marco de la aplicación del convenio de colaboración firmado el 19 de agosto de 2026 (n.º ENF/NG/2026/13) entre la Asociación Puente del Éxito para la Educación y el Desarrollo Sostenible de Tetuán y la Dirección Provincial del Ministerio de Educación Nacional, Educación Preescolar y Deportes de Tetuán, se celebró una reunión de coordinación en el colegio Mohamed Abed Aljabri.">
                 تطوان، يوم السبت 21 نونبر 2026. في إطار تفعيل مقتضيات اتفاقية الشراكة المبرمة بتاريخ 19 غشت 2026 (رقم ENF/NG/2026/13) بين جمعية جسر النجاح للتربية والتنمية المستدامة بتطوان والمديرية الإقليمية لوزارة التربية الوطنية والتعليم الأولي والتكوين المهني والتأهيل بتطوان، عُقد لقاء تنسيقي بمؤسسة الثانوية الإعدادية محمد عابد الجابري.
             </p>
 
             <p
                 data-fr="Cette rencontre avait pour objectif d’examiner les modalités de déploiement du programme de la Deuxième Chance – Nouvelle Génération au titre de l’année scolaire 2026-2027 et de mettre en place des mécanismes d’accompagnement de terrain au profit de la cellule de veille de l’établissement."
-                data-ar="وقد خُصص هذا اللقاء لبحث سبل تنزيل برنامج الفرصة الثانية – الجيل الجديد برسم الموسم الدراسي 2026–2027، وتفعيل آليات المواكبة الميدانية لخلية اليقظة بالمؤسسة.">
+                data-ar="وقد خُصص هذا اللقاء لبحث سبل تنزيل برنامج الفرصة الثانية – الجيل الجديد برسم الموسم الدراسي 2026–2027، وتفعيل آليات المواكبة الميدانية لخلية اليقظة بالمؤسسة."
+                data-es="Esta reunión tuvo como objetivo examinar las modalidades de aplicación del programa de Segunda Oportunidad – Nueva Generación para el curso escolar 2026-2027 y establecer mecanismos de acompañamiento sobre el terreno en beneficio de la célula de seguimiento del centro.">
                 وقد خُصص هذا اللقاء لبحث سبل تنزيل برنامج الفرصة الثانية – الجيل الجديد برسم الموسم الدراسي 2026–2027، وتفعيل آليات المواكبة الميدانية لخلية اليقظة بالمؤسسة.
             </p>
 
             <h3
                 data-fr="Participants à la réunion"
-                data-ar="المشاركون في اللقاء">
+                data-ar="المشاركون في اللقاء"
+                data-es="Participantes en la reunión">
                 المشاركون في اللقاء
             </h3>
 
             <p
                 data-fr="La réunion s’est déroulée en présence du directeur de l’établissement, du président et du trésorier de l’association, du spécialiste social de l’établissement ainsi que des deux assistantes sociales du Centre Taboula – Deuxième Chance Nouvelle Génération."
-                data-ar="حضر أشغال هذا اللقاء مدير المؤسسة التعليمية، ورئيس جمعية جسر النجاح للتربية والتنمية المستدامة بتطوان، وأمين مال الجمعية، والمختص الاجتماعي بالمؤسسة، والمساعدتان الاجتماعيتان بمركز طابولة – الفرصة الثانية الجيل الجديد.">
+                data-ar="حضر أشغال هذا اللقاء مدير المؤسسة التعليمية، ورئيس جمعية جسر النجاح للتربية والتنمية المستدامة بتطوان، وأمين مال الجمعية، والمختص الاجتماعي بالمؤسسة، والمساعدتان الاجتماعيتان بمركز طابولة – الفرصة الثانية الجيل الجديد."
+                data-es="La reunión contó con la presencia del director del centro educativo, del presidente y del tesorero de la asociación, del especialista social del centro, así como de las dos trabajadoras sociales del Centro Taboula – Segunda Oportunidad Nueva Generación.">
                 حضر أشغال هذا اللقاء مدير المؤسسة التعليمية، ورئيس جمعية جسر النجاح للتربية والتنمية المستدامة بتطوان، وأمين مال الجمعية، والمختص الاجتماعي بالمؤسسة، والمساعدتان الاجتماعيتان بمركز طابولة – الفرصة الثانية الجيل الجديد.
             </p>
 
             <h3
                 data-fr="Axes de coordination et objectifs de l’intervention"
-                data-ar="محاور التنسيق وأهداف التدخل">
+                data-ar="محاور التنسيق وأهداف التدخل"
+                data-es="Ejes de coordinación y objetivos de la intervención">
                 محاور التنسيق وأهداف التدخل
             </h3>
 
             <p
                 data-fr="1. Accompagnement des cellules de veille et de repérage : soutenir la cellule de veille de l’établissement et intégrer l’assistante sociale représentant l’association en tant que membre actif, afin de mettre en œuvre des initiatives favorisant la réinscription des jeunes non scolarisés et le maintien des élèves menacés de décrochage."
-                data-ar="1- مواكبة خلايا اليقظة والرصد: دعم خلية اليقظة بالمؤسسة وإدماج المساعدة الاجتماعية الممثلة للجمعية كعضو فاعل داخلها، لتنفيذ مبادرات وأنشطة معالجة تعزز القدرة على إعادة تسجيل غير الملتحقين والاحتفاظ بالتلاميذ المهددين بالانقطاع.">
+                data-ar="1- مواكبة خلايا اليقظة والرصد: دعم خلية اليقظة بالمؤسسة وإدماج المساعدة الاجتماعية الممثلة للجمعية كعضو فاعل داخلها، لتنفيذ مبادرات وأنشطة معالجة تعزز القدرة على إعادة تسجيل غير الملتحقين والاحتفاظ بالتلاميذ المهددين بالانقطاع."
+                data-es="1. Acompañamiento de las células de seguimiento y detección: apoyar la célula de seguimiento del centro e integrar a la trabajadora social representante de la asociación como miembro activo, con el fin de poner en marcha iniciativas que favorezcan la reinscripción de los jóvenes no escolarizados y la permanencia de los alumnos en riesgo de abandono escolar.">
                 1- مواكبة خلايا اليقظة والرصد: دعم خلية اليقظة بالمؤسسة وإدماج المساعدة الاجتماعية الممثلة للجمعية كعضو فاعل داخلها، لتنفيذ مبادرات وأنشطة معالجة تعزز القدرة على إعادة تسجيل غير الملتحقين والاحتفاظ بالتلاميذ المهددين بالانقطاع.
             </p>
 
             <p
                 data-fr="2. Coordination avec les équipes pédagogiques : contribuer à la mise en œuvre de plans d’action pour traiter les difficultés liées aux élèves non scolarisés et aux élèves ayant abandonné l’école, et assurer le suivi des situations à haut risque."
-                data-ar="2- التنسيق مع الخلايا التربوية: الإسهام في تنزيل برامج عمل لمعالجة الصعوبات المرتبطة بالتلاميذ غير الملتحقين والمنقطعين، وتتبع الحالات ذات الخطر المرتفع.">
+                data-ar="2- التنسيق مع الخلايا التربوية: الإسهام في تنزيل برامج عمل لمعالجة الصعوبات المرتبطة بالتلاميذ غير الملتحقين والمنقطعين، وتتبع الحالات ذات الخطر المرتفع."
+                data-es="2. Coordinación con los equipos pedagógicos: contribuir a la aplicación de planes de acción para abordar las dificultades relacionadas con los alumnos no escolarizados y aquellos que han abandonado la escuela, y garantizar el seguimiento de las situaciones de alto riesgo.">
                 2- التنسيق مع الخلايا التربوية: الإسهام في تنزيل برامج عمل لمعالجة الصعوبات المرتبطة بالتلاميذ غير الملتحقين والمنقطعين، وتتبع الحالات ذات الخطر المرتفع.
             </p>
 
             <p
                 data-fr="3. Soutien interne et médiation familiale : mobiliser les élèves en situation de décrochage à travers l’écoute, l’orientation et l’accompagnement psychologique et social, organiser des activités de développement des compétences de vie et assurer la médiation avec les familles afin de faciliter leur réintégration dans le parcours scolaire ordinaire."
-                data-ar="3- الدعم الداخلي والوساطة الأسرية: تعبئة التلاميذ في وضعية هدر مدرسي عبر آليات الإنصات والتوجيه والمواكبة النفسية والاجتماعية، وتنظيم أنشطة المهارات الحياتية والوساطة مع الأسر لإدماجهم في المسار النظامي.">
+                data-ar="3- الدعم الداخلي والوساطة الأسرية: تعبئة التلاميذ في وضعية هدر مدرسي عبر آليات الإنصات والتوجيه والمواكبة النفسية والاجتماعية، وتنظيم أنشطة المهارات الحياتية والوساطة مع الأسر لإدماجهم في المسار النظامي."
+                data-es="3. Apoyo interno y mediación familiar: movilizar a los alumnos en situación de abandono escolar mediante la escucha, la orientación y el acompañamiento psicológico y social, organizar actividades para desarrollar habilidades para la vida y facilitar la mediación con las familias para favorecer su reincorporación al sistema educativo ordinario.">
                 3- الدعم الداخلي والوساطة الأسرية: تعبئة التلاميذ في وضعية هدر مدرسي عبر آليات الإنصات والتوجيه والمواكبة النفسية والاجتماعية، وتنظيم أنشطة المهارات الحياتية والوساطة مع الأسر لإدماجهم في المسار النظامي.
             </p>
 
             <p
                 data-fr="4. Accompagnement des situations critiques : assurer le suivi des cas repérés, explorer et construire leurs projets personnels, puis les orienter vers le parcours le plus adapté, qu’il s’agisse d’une réintégration scolaire ou de parcours alternatifs."
-                data-ar="4- مواكبة الحالات ذات الخطر الحرج: تتبع الحالات المرصودة لاستكشاف مشاريعها الشخصية وبنائها، وتوجيهها نحو المسار الأنسب سواء عبر إعادة الإدماج أو المسارات البديلة.">
+                data-ar="4- مواكبة الحالات ذات الخطر الحرج: تتبع الحالات المرصودة لاستكشاف مشاريعها الشخصية وبنائها، وتوجيهها نحو المسار الأنسب سواء عبر إعادة الإدماج أو المسارات البديلة."
+                data-es="4. Acompañamiento de situaciones críticas: realizar el seguimiento de los casos detectados, explorar y construir sus proyectos personales y orientarlos hacia el itinerario más adecuado, ya sea mediante la reincorporación escolar o a través de itinerarios alternativos.">
                 4- مواكبة الحالات ذات الخطر الحرج: تتبع الحالات المرصودة لاستكشاف مشاريعها الشخصية وبنائها، وتوجيهها نحو المسار الأنسب سواء عبر إعادة الإدماج أو المسارات البديلة.
             </p>
 
             <p
                 data-fr="5. Facilitation et protection des données : coordonner, conformément aux règles et procédures en vigueur, l’accès aux listes et aux données relatives aux jeunes non scolarisés et aux élèves ayant abandonné leurs études durant l’année scolaire 2026-2027, tout en veillant strictement au respect des règles de gestion et de protection des données personnelles."
-                data-ar="5- تيسير المعطيات وحمايتها: التنسيق وفق الضوابط والمساطر الجاري بها العمل للحصول على اللوائح والمعطيات المتعلقة بغير الملتحقين والمنقطعين خلال الموسم الدراسي 2026–2027، مع الحرص الصارم على احترام قواعد تدبير وحماية المعطيات الشخصية.">
+                data-ar="5- تيسير المعطيات وحمايتها: التنسيق وفق الضوابط والمساطر الجاري بها العمل للحصول على اللوائح والمعطيات المتعلقة بغير الملتحقين والمنقطعين خلال الموسم الدراسي 2026–2027، مع الحرص الصارم على احترام قواعد تدبير وحماية المعطيات الشخصية."
+                data-es="5. Facilitación y protección de datos: coordinar, de conformidad con las normas y procedimientos vigentes, el acceso a las listas y a los datos relativos a los jóvenes no escolarizados y a los alumnos que han abandonado sus estudios durante el curso escolar 2026-2027, garantizando estrictamente el cumplimiento de las normas de gestión y protección de datos personales.">
                 5- تيسير المعطيات وحمايتها: التنسيق وفق الضوابط والمساطر الجاري بها العمل للحصول على اللوائح والمعطيات المتعلقة بغير الملتحقين والمنقطعين خلال الموسم الدراسي 2026–2027، مع الحرص الصارم على احترام قواعد تدبير وحماية المعطيات الشخصية.
             </p>
 
             <p
                 data-fr="À travers cette initiative, l’Association Pont du Succès pour l’Éducation et le Développement Durable de Tétouan réaffirme son engagement en faveur du travail participatif avec les équipes administratives et pédagogiques, afin d’assurer un accompagnement de proximité efficace au profit des apprenants et des familles, au service de l’éducation, de la formation et du développement durable dans la ville."
-                data-ar="وفي الختام، تؤكد جمعية جسر النجاح للتربية والتنمية المستدامة بتطوان من خلال هذه الخطوة التزامها المتواصل بالعمل التشاركي مع الأطر الإدارية والتربوية لتوفير الدعم القربِي والفعّال لفائدة المتعلمين والأسر، خدمةً لقضايا التربية والتكوين والتنمية المستدامة بالمدينة.">
+                data-ar="وفي الختام، تؤكد جمعية جسر النجاح للتربية والتنمية المستدامة بتطوان من خلال هذه الخطوة التزامها المتواصل بالعمل التشاركي مع الأطر الإدارية والتربوية لتوفير الدعم القربِي والفعّال لفائدة المتعلمين والأسر، خدمةً لقضايا التربية والتكوين والتنمية المستدامة بالمدينة."
+                data-es="A través de esta iniciativa, la Asociación Puente del Éxito para la Educación y el Desarrollo Sostenible de Tetuán reafirma su compromiso con el trabajo participativo junto a los equipos administrativos y pedagógicos, con el fin de garantizar un acompañamiento cercano y eficaz para los alumnos y sus familias, al servicio de la educación, la formación y el desarrollo sostenible en la ciudad.">
                 وفي الختام، تؤكد جمعية جسر النجاح للتربية والتنمية المستدامة بتطوان من خلال هذه الخطوة التزامها المتواصل بالعمل التشاركي مع الأطر الإدارية والتربوية لتوفير الدعم القربِي والفعّال لفائدة المتعلمين والأسر، خدمةً لقضايا التربية والتكوين والتنمية المستدامة بالمدينة.
             </p>
 
@@ -1711,40 +1896,42 @@
 
 <!-- END COORDINATION MODAL -->
 
-
-    <a href="#accueil" class="back-to-top">↑</a>
- 
-
+<a href="#accueil" class="back-to-top">↑</a>
 
 <footer>
     <div class="footer-content">
         <h3
             data-fr="Association Pont du Succès"
-            data-ar="جمعية جسر النجاح">
+            data-ar="جمعية جسر النجاح"
+            data-es="Asociación Puente del Éxito">
             Association Pont du Succès
         </h3>
 
         <p
             data-fr="Pour l'Éducation et le Développement Durable"
-            data-ar="للتربية والتنمية المستدامة">
+            data-ar="للتربية والتنمية المستدامة"
+            data-es="Por la Educación y el Desarrollo Sostenible">
             Pour l'Éducation et le Développement Durable
         </p>
 
         <p class="footer-location"
            data-fr="Tétouan, Maroc"
-           data-ar="تطوان، المغرب">
+           data-ar="تطوان، المغرب"
+           data-es="Tetuán, Marruecos">
             Tétouan, Maroc
         </p>
 
         <p
             data-fr="ICE : 003619566000091"
-            data-ar="رقم التعريف الموحد (ICE) : 003619566000091">
+            data-ar="رقم التعريف الموحد (ICE) : 003619566000091"
+            data-es="ICE: 003619566000091">
             ICE : 003619566000091
         </p>
 
         <p
             data-fr="IF : 66123117"
-            data-ar="المعرف الضريبي (IF) : 66123117">
+            data-ar="المعرف الضريبي (IF) : 66123117"
+            data-es="IF: 66123117">
             IF : 66123117
         </p>
 
@@ -1752,7 +1939,8 @@
 
         <p class="copyright"
            data-fr="© 2026 Association Pont du Succès — Tous droits réservés."
-           data-ar="© 2026 جمعية جسر النجاح — جميع الحقوق محفوظة.">
+           data-ar="© 2026 جمعية جسر النجاح — جميع الحقوق محفوظة."
+           data-es="© 2026 Asociación Puente del Éxito — Todos los derechos reservados.">
             © 2026 Association Pont du Succès — Tous droits réservés.
         </p>
     </div>
