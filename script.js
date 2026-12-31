@@ -791,6 +791,27 @@ document.addEventListener("DOMContentLoaded", function () {
         document.body.style.overflow = "hidden";
         showCoordinationImage(0);
     });
+    // تشغيل زر التنسيق الميداني في البطاقات المكررة
+const newsContainerCoordination = document.querySelector(
+    "#actualites .actualites-container"
+);
+
+if (newsContainerCoordination) {
+    newsContainerCoordination.addEventListener("click", function (event) {
+
+        const button = event.target.closest(".coordination-more-btn");
+
+        if (!button || !button.closest("[data-news-clone='true']")) {
+            return;
+        }
+
+        coordinationModal.classList.add("active");
+        coordinationModal.setAttribute("aria-hidden", "false");
+        document.body.style.overflow = "hidden";
+
+        showCoordinationImage(0);
+    });
+}
 
     coordinationModal.querySelector(".actualite-modal-close")
         .addEventListener("click", closeCoordinationModal);
@@ -826,3 +847,5 @@ document.addEventListener("DOMContentLoaded", function () {
 });
 
 });
+
+

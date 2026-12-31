@@ -148,43 +148,34 @@ nav a:hover::after {
 }
 
 
-/* ===== ACCUEIL ===== */
+
+/* =====================================
+   ACCUEIL - HERO SLIDER
+===================================== */
 
 #accueil {
-    min-height: 500px;
+    position: relative;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
     text-align: center;
-    padding: 40px;
 
-    background:
-        linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
-        url("images/photo 1.jpeg");
+    width: 100%;
+    height: 550px;
+    min-height: 550px;
+    padding: 40px 20px;
 
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-
-    color: white;
-    position: relative;
+    color: #ffffff;
     overflow: hidden;
+    isolation: isolate;
 }
 
-/* ===== HERO SLIDER ===== */
-
-#accueil {
-    position: relative;
-    overflow: hidden;
-    min-height: 500px;
-}
-
-/* الصور */
+/* صور الخلفية */
 .hero-slides {
     position: absolute;
     inset: 0;
-    z-index: 0;
+    z-index: -2;
     background-color: #123B5D;
 }
 
@@ -192,49 +183,120 @@ nav a:hover::after {
     position: absolute;
     inset: 0;
 
-    background-size: 100% 100%;
+    background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
 
     opacity: 0;
-    transition: opacity 1.2s ease-in-out;
+    transition: opacity 1s ease-in-out;
 }
 
 .hero-slide.active {
     opacity: 1;
 }
 
-/* الطبقة الداكنة */
+/* طبقة لتحسين وضوح النص */
 .hero-slides::after {
     content: "";
     position: absolute;
     inset: 0;
-    background: rgba(0, 0, 0, 0.40);
+    background: linear-gradient(
+        90deg,
+        rgba(0, 0, 0, 0.55),
+        rgba(0, 0, 0, 0.30)
+    );
     z-index: 1;
 }
 
-/* المحتوى */
+/* محتوى الواجهة */
 .hero-content {
     position: relative;
     z-index: 2;
+
+    width: 100%;
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 35px 40px;
+
+    text-align: center;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 20px;
+
+    backdrop-filter: blur(3px);
+    -webkit-backdrop-filter: blur(3px);
 }
 
-#accueil h2,
-#accueil p,
-#accueil .hero-buttons {
-    position: relative;
-    z-index: 1;
-}
-
-#accueil h2 {
+/* العنوان */
+.hero-content h2 {
+    color: #ffffff;
     font-size: 42px;
-    margin-bottom: 15px;
+    line-height: 1.3;
+    margin-bottom: 18px;
+    text-shadow: 0 2px 6px rgba(0, 0, 0, 0.55);
 }
 
-#accueil p {
-    font-size: 20px;
-    margin-bottom: 25px;
+/* الوصف */
+.hero-content p {
+    max-width: 720px;
+    margin: 0 auto 25px;
+
+    color: #ffffff;
+    font-size: 19px;
+    line-height: 1.7;
+    text-shadow: 0 2px 5px rgba(0, 0, 0, 0.55);
 }
+
+/* أزرار الواجهة */
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-top: 15px;
+}
+
+/* الهاتف */
+@media (max-width: 768px) {
+    #accueil {
+        height: 520px;
+        min-height: 520px;
+        padding: 25px 15px;
+    }
+
+    .hero-content {
+        max-width: 95%;
+        padding: 25px 18px;
+    }
+
+    .hero-content h2 {
+        font-size: 30px;
+    }
+
+    .hero-content p {
+        font-size: 16px;
+    }
+
+    .hero-buttons {
+        gap: 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-content {
+        padding: 22px 15px;
+    }
+
+    .hero-content h2 {
+        font-size: 25px;
+    }
+
+    .hero-content p {
+        font-size: 15px;
+    }
+}
+
 
 
 /* ===== HERO BUTTONS ===== */
@@ -1412,6 +1474,13 @@ section {
     border-radius: 24px;
     box-shadow: 0 8px 30px rgba(11, 61, 145, 0.10);
 }
+/* إزالة الهوامش عن الواجهة الرئيسية */
+#accueil {
+    margin: 0;
+    padding: 40px 20px;
+    border-radius: 0;
+    box-shadow: none;
+}
 
 /* Titres */
 section h2 {
@@ -1492,7 +1561,7 @@ footer {
     color: white;
 }
 
-footer h3,س
+footer h3,
 footer p {
     color: white;
 }
@@ -8121,4 +8190,1489 @@ html[dir="rtl"] #contact .contact-link:hover {
 
 #contact .contact-arrow {
     font-size: 25px !important;
+}
+
+
+/* =========================================
+   ACTUALITES - COMPACT PROFESSIONAL CARDS
+========================================= */
+
+#actualites {
+    overflow: hidden;
+}
+
+#actualites .actualites-marquee {
+    width: 100%;
+    overflow: hidden;
+    padding: 20px 0 30px;
+    direction: ltr;
+}
+
+#actualites .actualites-track {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: stretch;
+    width: max-content;
+    max-width: none;
+    gap: 22px;
+    animation: actualitesTicker 38s linear infinite;
+    will-change: transform;
+}
+
+/* حجم البطاقة */
+#actualites .actualite-card {
+    flex: 0 0 300px;
+    width: 300px;
+    max-width: 300px;
+    min-height: 0 !important;
+    height: 390px !important;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    border-radius: 15px;
+    background: #fff;
+    border: 1px solid #e9edf5;
+    box-shadow: 0 8px 22px rgba(20, 40, 80, 0.09);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* إبراز البطاقة الثانية في كل مجموعة */
+#actualites .actualite-card:nth-child(5n + 2) {
+    background: #0645c5;
+    color: #fff;
+    border-color: #0645c5;
+    box-shadow: 0 12px 28px rgba(6, 69, 197, 0.24);
+    transform: translateY(-8px);
+}
+
+/* الصورة */
+#actualites .actualite-card .actualite-image {
+    flex: 0 0 165px !important;
+    height: 165px !important;
+    width: 100%;
+    overflow: hidden;
+}
+
+#actualites .actualite-card .actualite-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* محتوى البطاقة */
+#actualites .actualite-card .actualite-content {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    padding: 15px 17px;
+    min-height: 0;
+}
+
+/* التاريخ والتصنيف */
+#actualites .actualite-card .actualite-meta {
+    font-size: 11px;
+    margin-bottom: 8px;
+}
+
+/* العنوان */
+#actualites .actualite-card .actualite-content h3 {
+    font-size: 16px;
+    line-height: 1.5;
+    margin: 0 0 9px;
+}
+
+/* الوصف */
+#actualites .actualite-card .actualite-content > p {
+    font-size: 12px;
+    line-height: 1.7;
+    margin-bottom: 10px;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+/* أزرار القراءة */
+#actualites .actualite-card .actualite-content button {
+    margin-top: auto;
+    align-self: flex-end;
+    font-size: 12px;
+    padding: 8px 15px;
+    border-radius: 20px;
+}
+
+/* النصوص داخل البطاقة الزرقاء */
+#actualites .actualite-card:nth-child(5n + 2) h3,
+#actualites .actualite-card:nth-child(5n + 2) p,
+#actualites .actualite-card:nth-child(5n + 2) .actualite-meta {
+    color: #fff;
+}
+
+#actualites .actualite-card:nth-child(5n + 2) button {
+    background: #fff;
+    color: #0645c5;
+}
+
+/* الحركة من اليمين إلى اليسار */
+@keyframes actualitesTicker {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+/* إيقاف الحركة عند مرور الماوس */
+#actualites .actualites-marquee:hover .actualites-track {
+    animation-play-state: paused;
+}
+
+/* الأجهزة اللوحية */
+@media (max-width: 900px) {
+    #actualites .actualite-card {
+        flex-basis: 280px;
+        width: 280px;
+        max-width: 280px;
+    }
+}
+
+/* الهاتف */
+@media (max-width: 600px) {
+    #actualites .actualites-track {
+        animation-duration: 32s;
+    }
+
+    #actualites .actualite-card {
+        flex-basis: 260px;
+        width: 260px;
+        max-width: 260px;
+        height: 380px !important;
+    }
+
+    #actualites .actualite-card .actualite-image {
+        flex-basis: 150px !important;
+        height: 150px !important;
+    }
+}
+
+/* احترام إعداد تقليل الحركة */
+@media (prefers-reduced-motion: reduce) {
+    #actualites .actualites-track {
+        animation: none;
+        transform: none;
+    }
+}
+
+
+/* =========================================
+   ACTUALITES - FINAL COMPACT LAYOUT
+========================================= */
+
+/* تحديد عرض منطقة البطاقات */
+#actualites .actualites-marquee {
+    width: min(1040px, calc(100% - 32px));
+    margin: 0 auto;
+    overflow: hidden;
+    padding: 18px 0 25px;
+}
+
+/* المسافة بين البطاقات */
+#actualites .actualites-track {
+    gap: 22px;
+}
+
+/* تصغير البطاقات */
+#actualites .actualite-card {
+    flex: 0 0 310px !important;
+    width: 310px !important;
+    max-width: 310px !important;
+    height: 390px !important;
+    min-height: 390px !important;
+    border-radius: 14px;
+}
+
+/* تصغير الصور */
+#actualites .actualite-card .actualite-image {
+    flex: 0 0 145px !important;
+    height: 145px !important;
+}
+
+/* مساحة النص */
+#actualites .actualite-card .actualite-content {
+    padding: 13px 15px;
+}
+
+/* العناوين */
+#actualites .actualite-card .actualite-content h3 {
+    font-size: 15px;
+    line-height: 1.45;
+    margin-bottom: 7px;
+}
+
+/* الوصف */
+#actualites .actualite-card .actualite-content > p {
+    font-size: 11px;
+    line-height: 1.6;
+    -webkit-line-clamp: 3;
+    line-clamp: 3;
+}
+
+/* التاريخ والتصنيف */
+#actualites .actualite-card .actualite-meta {
+    font-size: 10px;
+    margin-bottom: 7px;
+}
+
+/* زر القراءة */
+#actualites .actualite-card .actualite-content button {
+    font-size: 11px;
+    padding: 7px 13px;
+}
+
+/* الهاتف */
+@media (max-width: 600px) {
+    #actualites .actualites-marquee {
+        width: calc(100% - 20px);
+    }
+
+    #actualites .actualite-card {
+        flex-basis: 270px !important;
+        width: 270px !important;
+        max-width: 270px !important;
+        height: 370px !important;
+        min-height: 370px !important;
+    }
+
+    #actualites .actualite-card .actualite-image {
+        flex-basis: 135px !important;
+        height: 135px !important;
+    }
+}
+
+/* Alternance blanc / bleu pour les actualités */
+
+/* Cartes impaires : blanches */
+#actualites .actualite-card:nth-child(odd) {
+    background: #ffffff !important;
+    color: #24445d !important;
+    border: 1px solid #e8edf5;
+}
+
+/* Cartes paires : bleues */
+#actualites .actualite-card:nth-child(even) {
+    background: #0847c5 !important;
+    color: #ffffff !important;
+    border: 1px solid #0847c5;
+    box-shadow: 0 10px 25px rgba(8, 71, 197, 0.18);
+}
+
+/* Titres et textes */
+#actualites .actualite-card:nth-child(even) h3,
+#actualites .actualite-card:nth-child(even) p,
+#actualites .actualite-card:nth-child(even) .actualite-meta {
+    color: #ffffff !important;
+}
+
+/* Boutons des cartes bleues */
+#actualites .actualite-card:nth-child(even) button {
+    background: #ffffff !important;
+    color: #0847c5 !important;
+    border: none;
+}
+
+/* Boutons des cartes blanches */
+#actualites .actualite-card:nth-child(odd) button {
+    background: #1768bd;
+    color: #ffffff;
+}
+
+/* تحسين توزيع محتوى بطاقات الأخبار */
+
+#actualites .actualite-card .actualite-content {
+    justify-content: flex-start;
+    gap: 8px;
+    padding: 14px 15px;
+}
+
+#actualites .actualite-card .actualite-content h3 {
+    margin: 4px 0;
+    min-height: 0;
+}
+
+#actualites .actualite-card .actualite-content > p {
+    margin: 0 0 8px;
+}
+
+/* تثبيت الزر في أسفل البطاقة */
+#actualites .actualite-card .actualite-content button {
+    margin-top: auto;
+    align-self: flex-end;
+}
+
+/* الحفاظ على وضوح النص في البطاقات الزرقاء */
+#actualites .actualite-card:nth-child(even) .actualite-content h3,
+#actualites .actualite-card:nth-child(even) .actualite-content p {
+    color: #fff;
+}
+
+/* =========================================
+   FIX NEWS CARD CONTENT OVERLAP
+========================================= */
+
+#actualites .actualite-card {
+    height: 420px !important;
+    min-height: 420px !important;
+    overflow: hidden;
+}
+
+#actualites .actualite-card .actualite-content {
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: flex-start !important;
+    align-items: stretch !important;
+    flex: 1 1 auto !important;
+    min-height: 0 !important;
+    padding: 14px 15px 16px !important;
+    gap: 7px !important;
+    overflow: hidden;
+}
+
+/* العنوان */
+#actualites .actualite-card .actualite-content h3 {
+    position: static !important;
+    margin: 3px 0 5px !important;
+    line-height: 1.45 !important;
+    font-size: 15px !important;
+    flex: 0 0 auto !important;
+}
+
+/* الوصف */
+#actualites .actualite-card .actualite-content > p {
+    position: static !important;
+    margin: 0 0 8px !important;
+    line-height: 1.55 !important;
+    font-size: 11px !important;
+    flex: 0 1 auto !important;
+    max-height: 54px;
+    overflow: hidden;
+}
+
+/* الزر */
+#actualites .actualite-card .actualite-content button {
+    position: static !important;
+    margin: auto 0 0 auto !important;
+    align-self: flex-end !important;
+    flex: 0 0 auto !important;
+    z-index: 2;
+}
+
+/* تصحيح البطاقة الزرقاء */
+#actualites .actualite-card:nth-child(even) {
+    color: #fff;
+}
+
+#actualites .actualite-card:nth-child(even) h3,
+#actualites .actualite-card:nth-child(even) p {
+    color: #fff !important;
+}
+
+/* الهاتف */
+@media (max-width: 600px) {
+    #actualites .actualite-card {
+        height: 410px !important;
+        min-height: 410px !important;
+    }
+}
+
+
+/* =========================================
+   ACTUALITES - DESIGN IMAGE REFERENCE
+========================================= */
+
+#actualites {
+    overflow: hidden;
+}
+
+#actualites .actualites-marquee {
+    width: min(1040px, calc(100% - 32px));
+    margin: 0 auto;
+    overflow: hidden;
+    direction: ltr;
+    padding: 18px 0 25px;
+}
+
+#actualites .actualites-track {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: stretch;
+    width: max-content;
+    max-width: none;
+    gap: 22px;
+    animation: actualitesTicker 38s linear infinite;
+    will-change: transform;
+}
+
+/* جميع البطاقات بنفس التصميم */
+#actualites .actualite-card {
+    position: relative;
+    flex: 0 0 320px !important;
+    width: 320px !important;
+    max-width: 320px !important;
+    height: 390px !important;
+    min-height: 390px !important;
+    overflow: hidden;
+    border: none !important;
+    border-radius: 15px;
+    background: #263e50 !important;
+    color: #fff !important;
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.12);
+    transform: none !important;
+}
+
+/* الصورة تملأ البطاقة */
+#actualites .actualite-card .actualite-image {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100% !important;
+    flex: none !important;
+    overflow: hidden;
+    z-index: 0;
+}
+
+#actualites .actualite-card .actualite-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* التدرج الداكن فوق الصورة */
+#actualites .actualite-card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background: linear-gradient(
+        to bottom,
+        rgba(8, 25, 40, 0.02) 25%,
+        rgba(8, 25, 40, 0.45) 55%,
+        rgba(8, 25, 40, 0.88) 100%
+    );
+    pointer-events: none;
+}
+
+/* النصوص فوق الصورة */
+#actualites .actualite-card .actualite-content {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: flex-end !important;
+    align-items: stretch !important;
+    padding: 18px !important;
+    background: transparent !important;
+    color: #fff !important;
+    gap: 8px;
+}
+
+/* التاريخ والتصنيف */
+#actualites .actualite-card .actualite-meta {
+    color: #fff !important;
+    font-size: 10px;
+    margin: 0;
+}
+
+/* العنوان */
+#actualites .actualite-card .actualite-content h3 {
+    color: #fff !important;
+    font-size: 17px !important;
+    line-height: 1.4 !important;
+    margin: 0 !important;
+}
+
+/* الوصف */
+#actualites .actualite-card .actualite-content > p {
+    color: rgba(255, 255, 255, 0.92) !important;
+    font-size: 12px !important;
+    line-height: 1.6 !important;
+    margin: 0 !important;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+/* زر قراءة المزيد */
+#actualites .actualite-card .actualite-content button {
+    align-self: flex-start !important;
+    margin: 5px 0 0 !important;
+    color: #fff !important;
+    background: rgba(255, 255, 255, 0.16) !important;
+    border: 1px solid rgba(255, 255, 255, 0.65) !important;
+    border-radius: 20px;
+    padding: 7px 14px;
+    font-size: 11px;
+}
+
+/* إلغاء تمييز البطاقات الزرقاء والبيضاء */
+#actualites .actualite-card:nth-child(n) {
+    background: #263e50 !important;
+    color: #fff !important;
+    border-color: transparent !important;
+    transform: none !important;
+}
+
+#actualites .actualite-card:nth-child(n) h3,
+#actualites .actualite-card:nth-child(n) p,
+#actualites .actualite-card:nth-child(n) .actualite-meta {
+    color: #fff !important;
+}
+
+/* الحركة */
+@keyframes actualitesTicker {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+/* إيقاف الحركة عند مرور مؤشر الفأرة */
+#actualites .actualites-marquee:hover .actualites-track {
+    animation-play-state: paused;
+}
+
+/* الأجهزة اللوحية */
+@media (max-width: 900px) {
+    #actualites .actualite-card {
+        flex-basis: 280px !important;
+        width: 280px !important;
+        max-width: 280px !important;
+    }
+}
+
+/* الهاتف */
+@media (max-width: 600px) {
+    #actualites .actualites-marquee {
+        width: calc(100% - 10px);
+    }
+
+    #actualites .actualites-track {
+        animation-duration: 32s;
+    }
+
+    #actualites .actualite-card {
+        flex-basis: 270px !important;
+        width: 270px !important;
+        max-width: 270px !important;
+        height: 380px !important;
+        min-height: 380px !important;
+    }
+}
+
+
+/* =====================================
+   ACTUALITES - FULL IMAGE CARD DESIGN
+===================================== */
+
+#actualites .actualite-card {
+    position: relative !important;
+    display: block !important;
+    flex: 0 0 320px !important;
+    width: 320px !important;
+    height: 390px !important;
+    min-height: 390px !important;
+    overflow: hidden !important;
+    border: none !important;
+    border-radius: 18px !important;
+    background: #24465e !important;
+    box-shadow: 0 8px 24px rgba(0,0,0,.10);
+}
+
+/* الصورة تغطي البطاقة كاملة */
+#actualites .actualite-card .actualite-image {
+    position: absolute !important;
+    inset: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    z-index: 0 !important;
+}
+
+#actualites .actualite-card .actualite-image img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+}
+
+/* التدرج الأزرق الداكن */
+#actualites .actualite-card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background: linear-gradient(
+        to bottom,
+        transparent 30%,
+        rgba(20, 55, 78, .35) 52%,
+        rgba(20, 55, 78, .96) 100%
+    );
+    pointer-events: none;
+}
+
+/* محتوى البطاقة */
+#actualites .actualite-card .actualite-content {
+    position: absolute !important;
+    inset: 0 !important;
+    z-index: 2 !important;
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: flex-end !important;
+    align-items: flex-start !important;
+    padding: 22px !important;
+    background: transparent !important;
+    color: #fff !important;
+    gap: 9px !important;
+}
+
+/* التاريخ */
+#actualites .actualite-card .actualite-meta {
+    color: #fff !important;
+    font-size: 12px !important;
+    font-weight: 500 !important;
+    margin: 0 0 2px !important;
+    background: transparent !important;
+    border: none !important;
+    padding: 0 !important;
+}
+
+/* العنوان */
+#actualites .actualite-card .actualite-content h3 {
+    color: #fff !important;
+    font-size: 21px !important;
+    font-weight: 500 !important;
+    line-height: 1.4 !important;
+    margin: 0 !important;
+}
+
+/* الوصف المختصر */
+#actualites .actualite-card .actualite-content > p {
+    color: rgba(255,255,255,.92) !important;
+    font-size: 14px !important;
+    line-height: 1.65 !important;
+    margin: 5px 0 0 !important;
+    display: -webkit-box !important;
+    -webkit-line-clamp: 3;
+    line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden !important;
+}
+
+/* إخفاء التصنيفات والأزرار داخل البطاقة */
+#actualites .actualite-card .actualite-content button {
+    display: none !important;
+}
+
+/* إلغاء ألوان البطاقات المتناوبة */
+#actualites .actualite-card:nth-child(n) {
+    background: #24465e !important;
+    color: #fff !important;
+    transform: none !important;
+}
+
+/* الهاتف */
+@media (max-width: 600px) {
+    #actualites .actualite-card {
+        flex-basis: 280px !important;
+        width: 280px !important;
+        height: 390px !important;
+        min-height: 390px !important;
+    }
+
+    #actualites .actualite-card .actualite-content {
+        padding: 18px !important;
+    }
+
+    #actualites .actualite-card .actualite-content h3 {
+        font-size: 19px !important;
+    }
+}
+
+/* ACTUALITES - FINAL TEXT POSITION */
+
+#actualites .actualite-card .actualite-content {
+    justify-content: flex-end !important;
+    padding: 24px !important;
+    gap: 10px !important;
+}
+
+/* إظهار التاريخ فقط وإخفاء التصنيف */
+#actualites .actualite-card .actualite-meta > *:not(:first-child) {
+    display: none !important;
+}
+
+/* تصميم التاريخ */
+#actualites .actualite-card .actualite-meta,
+#actualites .actualite-card .actualite-date,
+#actualites .actualite-card .actualite-date-value {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    color: #fff !important;
+    padding: 0 !important;
+    font-size: 12px !important;
+    font-weight: 500 !important;
+    margin: 0 !important;
+}
+
+/* العنوان */
+#actualites .actualite-card .actualite-content h3 {
+    font-size: 20px !important;
+    line-height: 1.4 !important;
+    font-weight: 500 !important;
+    margin: 0 !important;
+}
+
+/* الوصف */
+#actualites .actualite-card .actualite-content > p {
+    font-size: 13px !important;
+    line-height: 1.65 !important;
+    margin: 2px 0 0 !important;
+    -webkit-line-clamp: 3 !important;
+    line-clamp: 3 !important;
+    overflow: hidden !important;
+}
+
+/* إخفاء زر القراءة على البطاقة فقط */
+#actualites .actualite-card .actualite-content button {
+    display: none !important;
+}
+
+/* ACTUALITES - TITLES ONLY */
+
+#actualites .actualite-card .actualite-content {
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: flex-end !important;
+    align-items: flex-start !important;
+    padding: 24px !important;
+    gap: 0 !important;
+}
+
+/* إخفاء التاريخ والتصنيف والوصف والأزرار */
+#actualites .actualite-card .actualite-meta,
+#actualites .actualite-card .actualite-content > p,
+#actualites .actualite-card .actualite-content button {
+    display: none !important;
+}
+
+/* العنوان فقط */
+#actualites .actualite-card .actualite-content h3 {
+    display: block !important;
+    color: #ffffff !important;
+    font-size: 19px !important;
+    font-weight: 500 !important;
+    line-height: 1.5 !important;
+    text-align: left !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    max-width: 100% !important;
+}
+
+/* العربية */
+html[dir="rtl"] #actualites .actualite-card .actualite-content h3 {
+    text-align: right !important;
+}
+
+/* الهاتف */
+@media (max-width: 600px) {
+    #actualites .actualite-card .actualite-content {
+        padding: 18px !important;
+    }
+
+    #actualites .actualite-card .actualite-content h3 {
+        font-size: 17px !important;
+    }
+}
+
+/* SHOW DATE + TITLE ONLY */
+
+#actualites .actualite-card .actualite-content {
+    justify-content: flex-end !important;
+    gap: 9px !important;
+}
+
+/* إظهار التاريخ */
+#actualites .actualite-card .actualite-meta {
+    display: flex !important;
+    order: 1;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: transparent !important;
+}
+
+/* إخفاء التصنيف */
+#actualites .actualite-card .actualite-meta > *:not(:first-child) {
+    display: none !important;
+}
+
+/* التاريخ دون شارة */
+#actualites .actualite-card .actualite-meta > :first-child {
+    display: inline !important;
+    color: #fff !important;
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+    font-size: 12px !important;
+    font-weight: 500 !important;
+}
+
+/* العنوان */
+#actualites .actualite-card .actualite-content h3 {
+    order: 2;
+    display: block !important;
+    color: #fff !important;
+    font-size: 18px !important;
+    line-height: 1.5 !important;
+    font-weight: 500 !important;
+    margin: 0 !important;
+}
+
+/* إخفاء الوصف والزر */
+#actualites .actualite-card .actualite-content > p,
+#actualites .actualite-card .actualite-content button {
+    display: none !important;
+}
+
+/* ACTUALITES - DATE + TITLE + READ MORE */
+
+/* إظهار التاريخ */
+#actualites .actualite-card .actualite-meta {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    background: transparent !important;
+    padding: 0 !important;
+    margin: 0 0 8px !important;
+    gap: 0 !important;
+}
+
+/* إخفاء التصنيف فقط */
+#actualites .actualite-card .actualite-meta > *:not(:first-child) {
+    display: none !important;
+}
+
+/* التاريخ */
+#actualites .actualite-card .actualite-meta > :first-child {
+    color: #fff !important;
+    background: transparent !important;
+    border: none !important;
+    padding: 0 !important;
+    font-size: 12px !important;
+    font-weight: 500 !important;
+}
+
+/* العنوان */
+#actualites .actualite-card .actualite-content h3 {
+    display: block !important;
+    color: #fff !important;
+    font-size: 18px !important;
+    line-height: 1.5 !important;
+    margin: 0 0 10px !important;
+}
+
+/* إخفاء الوصف */
+#actualites .actualite-card .actualite-content > p {
+    display: none !important;
+}
+
+/* إعادة زر اقرأ المزيد */
+#actualites .actualite-card .actualite-content button {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    color: #fff !important;
+    background: rgba(255,255,255,.15) !important;
+    border: 1px solid rgba(255,255,255,.6) !important;
+    border-radius: 22px !important;
+    padding: 7px 15px !important;
+    font-size: 12px !important;
+    margin-top: 2px !important;
+}
+
+/* ترتيب عناصر بطاقة الخبر */
+#actualites .actualite-card .actualite-content {
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: flex-end !important;
+    align-items: flex-start !important;
+}
+
+/* التاريخ أولاً */
+#actualites .actualite-card .actualite-meta {
+    order: 1 !important;
+    width: 100%;
+}
+
+/* العنوان ثانياً */
+#actualites .actualite-card .actualite-content h3 {
+    order: 2 !important;
+    font-size: 17px !important;
+    line-height: 1.5 !important;
+    margin: 0 0 8px !important;
+}
+
+/* زر القراءة أخيراً */
+#actualites .actualite-card .actualite-content button {
+    order: 3 !important;
+    display: inline-flex !important;
+    margin-top: 5px !important;
+}
+
+/* إخفاء الوصف */
+#actualites .actualite-card .actualite-content > p {
+    display: none !important;
+}
+
+/* Date ou saison scolaire */
+#actualites .actualite-card .actualite-meta {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    order: 1 !important;
+    gap: 0 !important;
+    margin-bottom: 8px !important;
+    background: transparent !important;
+}
+
+/* Masquer uniquement la catégorie Actualité */
+#actualites .actualite-card .actualite-meta > *:first-child:not(.actualite-date):not(.actualite-date-value):not(.actualite-saison) {
+    display: none !important;
+}
+
+/* Affichage simple de la date et de la saison */
+#actualites .actualite-card .actualite-date,
+#actualites .actualite-card .actualite-date-value,
+#actualites .actualite-card .actualite-saison {
+    display: inline !important;
+    color: #fff !important;
+    background: transparent !important;
+    border: none !important;
+    padding: 0 !important;
+    font-size: 12px !important;
+    font-weight: 500 !important;
+}
+
+
+/* =================================
+   ACTUALITES - PREMIUM BACKGROUND
+================================= */
+
+#actualites {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    padding: 85px 25px 110px !important;
+    background-color: #fbfaf7 !important;
+    background-image: url("images/actualites-background.png") !important;
+    background-size: cover !important;
+    background-position: center center !important;
+    background-repeat: no-repeat !important;
+    border-radius: 0 !important;
+}
+
+/* عنوان الأخبار */
+#actualites h2 {
+    color: #123b65 !important;
+    font-size: 38px !important;
+    font-weight: 750 !important;
+    text-align: center !important;
+}
+
+/* بطاقات بيضاء أنيقة */
+#actualites .actualite-card {
+    background: #fff !important;
+    border: 1px solid rgba(190, 155, 82, .18) !important;
+    border-radius: 20px !important;
+    box-shadow: 0 12px 32px rgba(20, 48, 75, .13) !important;
+}
+
+/* أزرار ذهبية وكحلية */
+#actualites .actualite-card button {
+    background: #123b65 !important;
+    color: #fff !important;
+    border: 1px solid #c8a45d !important;
+    border-radius: 25px !important;
+}
+
+#actualites .actualite-card button:hover {
+    background: #c8a45d !important;
+    color: #123b65 !important;
+}
+
+
+
+
+
+/* =====================================
+   REMOVE OUTER MARGINS - FULL WIDTH
+===================================== */
+
+html,
+body {
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow-x: hidden !important;
+}
+
+#actualites {
+    position: relative !important;
+
+    /* عرض كامل الشاشة */
+    width: 100vw !important;
+    max-width: 100vw !important;
+
+    /* إلغاء الهوامش الخارجية */
+    margin-left: calc(50% - 50vw) !important;
+    margin-right: calc(50% - 50vw) !important;
+
+    /* إزالة الزوايا والحدود */
+    border: none !important;
+    border-radius: 0 !important;
+
+    /* الخلفية */
+    background-size: 100% 100% !important;
+    background-position: center bottom !important;
+}
+
+/* إزالة الهوامش من الحاوية المباشرة */
+#actualites .actualites-marquee {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+}
+
+/* الهواتف */
+@media (max-width: 768px) {
+    #actualites {
+        width: 100vw !important;
+        max-width: 100vw !important;
+        margin-left: calc(50% - 50vw) !important;
+        margin-right: calc(50% - 50vw) !important;
+    }
+}
+
+/* Saison scolaire badge */
+#actualites .actualite-meta {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: center !important;
+    gap: 8px !important;
+}
+
+#actualites .actualite-saison {
+    display: inline-flex !important;
+    align-items: center !important;
+    width: fit-content !important;
+    margin: 0 !important;
+    padding: 7px 13px !important;
+    border-radius: 20px !important;
+    background: #e8f2fc !important;
+    color: #245b86 !important;
+    border: 1px solid #c9dced !important;
+    font-size: 12px !important;
+    font-weight: 700 !important;
+    line-height: 1.4 !important;
+    white-space: nowrap !important;
+}
+
+
+/* Actualité et saison sur la même ligne */
+#actualites .actualite-meta {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    flex-wrap: wrap !important;
+    gap: 12px !important;
+}
+
+
+/* ========================================
+   ASSOCIATION STATISTICS
+   Association Pont du Succès
+======================================== */
+
+#association-stats {
+    width: 100%;
+    padding: 65px 5%;
+    background: #ffffff;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+#association-stats .stats-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+#association-stats .stats-heading h2 {
+    color: #173D67;
+    font-size: 30px;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+#association-stats .stats-heading p {
+    color: #64748b;
+    font-size: 15px;
+    margin: 0;
+}
+
+#association-stats .stats-container {
+    max-width: 1250px;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 25px;
+    align-items: start;
+}
+
+#association-stats .stat-item {
+    text-align: center;
+    min-width: 0;
+}
+
+#association-stats .stat-icon {
+    font-size: 43px;
+    margin-bottom: 20px;
+    line-height: 1;
+}
+
+#association-stats .stat-icon.turquoise {
+    color: #168B9B;
+}
+
+#association-stats .stat-icon.green {
+    color: #399B55;
+}
+
+#association-stats .stat-number {
+    color: #202A36;
+    font-size: clamp(30px, 3.2vw, 48px);
+    font-weight: 850;
+    line-height: 1.15;
+    margin-bottom: 10px;
+    direction: ltr;
+}
+
+#association-stats .stat-label {
+    color: #354354;
+    font-size: 14px;
+    font-weight: 750;
+    line-height: 1.7;
+}
+
+/* Tablet */
+
+@media (max-width: 900px) {
+    #association-stats .stats-container {
+        grid-template-columns: repeat(3, 1fr);
+        row-gap: 40px;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 550px) {
+    #association-stats {
+        padding: 45px 15px;
+    }
+
+    #association-stats .stats-heading h2 {
+        font-size: 23px;
+    }
+
+    #association-stats .stats-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 35px 15px;
+    }
+
+    #association-stats .stat-icon {
+        font-size: 35px;
+        margin-bottom: 14px;
+    }
+
+    #association-stats .stat-number {
+        font-size: 34px;
+    }
+
+    #association-stats .stat-label {
+        font-size: 12px;
+    }
+}
+
+
+
+/* =====================================
+   STATISTICS - FINAL DESIGN
+   Pont du Succès
+===================================== */
+
+/* Hide section title and subtitle */
+#association-stats .stats-heading {
+    display: none !important;
+}
+
+/* Main section */
+#association-stats {
+    width: 100%;
+    padding: 48px 4%;
+    background: #ffffff;
+    border-radius: 24px;
+    box-sizing: border-box;
+}
+
+/* Five items in one horizontal row */
+#association-stats .stats-container {
+    max-width: 1450px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 18px;
+    align-items: center;
+}
+
+/* Each statistic */
+#association-stats .stat-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    min-width: 0;
+    padding: 10px 5px;
+}
+
+/* Icons */
+#association-stats .stat-icon {
+    font-size: 39px;
+    line-height: 1;
+    margin-bottom: 17px;
+    transition: transform 0.3s ease;
+}
+
+#association-stats .stat-item:hover .stat-icon {
+    transform: translateY(-5px);
+}
+
+#association-stats .stat-icon.turquoise {
+    color: #168B9B;
+}
+
+#association-stats .stat-icon.green {
+    color: #399B55;
+}
+
+/* Numbers */
+#association-stats .stat-number {
+    color: #173D67;
+    font-size: clamp(36px, 3.2vw, 49px);
+    font-weight: 850;
+    line-height: 1.1;
+    margin-bottom: 12px;
+    direction: ltr;
+    font-variant-numeric: tabular-nums;
+}
+
+/* Labels */
+#association-stats .stat-label {
+    color: #303B48;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.6;
+    max-width: 190px;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+    #association-stats .stats-container {
+        grid-template-columns: repeat(3, 1fr);
+        row-gap: 30px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 550px) {
+    #association-stats {
+        padding: 35px 12px;
+        border-radius: 16px;
+    }
+
+    #association-stats .stats-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 28px 10px;
+    }
+
+    #association-stats .stat-icon {
+        font-size: 33px;
+        margin-bottom: 13px;
+    }
+
+    #association-stats .stat-number {
+        font-size: 34px;
+        margin-bottom: 8px;
+    }
+
+    #association-stats .stat-label {
+        font-size: 12px;
+    }
+}
+
+/* =========================================
+   STATISTICS - PREMIUM FULL WIDTH DESIGN
+   Association Pont du Succès
+========================================= */
+
+#association-stats {
+    width: 100vw !important;
+    max-width: none !important;
+
+    /* Remove side margins */
+    margin-left: calc(50% - 50vw) !important;
+    margin-right: calc(50% - 50vw) !important;
+
+    padding: 55px 2.5% !important;
+
+    background: #ffffff !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+
+    box-sizing: border-box !important;
+    overflow: hidden;
+}
+
+/* Statistics layout */
+#association-stats .stats-container {
+    width: 100% !important;
+    max-width: 1500px !important;
+    margin: 0 auto !important;
+
+    display: grid !important;
+    grid-template-columns: repeat(5, minmax(0, 1fr)) !important;
+
+    gap: 15px !important;
+    align-items: center;
+}
+
+/* Individual statistics */
+#association-stats .stat-item {
+    text-align: center;
+    padding: 12px 5px;
+    transition: transform 0.3s ease;
+}
+
+#association-stats .stat-item:hover {
+    transform: translateY(-5px);
+}
+
+/* Icons */
+#association-stats .stat-icon {
+    font-size: 45px !important;
+    line-height: 1 !important;
+    margin-bottom: 19px !important;
+}
+
+#association-stats .stat-icon.turquoise {
+    color: #168B9B !important;
+}
+
+#association-stats .stat-icon.green {
+    color: #399B55 !important;
+}
+
+/* Numbers */
+#association-stats .stat-number {
+    color: #173D67 !important;
+    font-size: clamp(38px, 3.5vw, 54px) !important;
+    font-weight: 900 !important;
+    line-height: 1.1 !important;
+    letter-spacing: -1.5px;
+    margin-bottom: 12px !important;
+    direction: ltr;
+}
+
+/* Labels */
+#association-stats .stat-label {
+    color: #435466 !important;
+    font-size: 14px !important;
+    font-weight: 750 !important;
+    line-height: 1.7 !important;
+    max-width: 210px;
+    margin: 0 auto;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+    #association-stats {
+        padding: 40px 20px !important;
+    }
+
+    #association-stats .stats-container {
+        grid-template-columns: repeat(3, 1fr) !important;
+        row-gap: 30px !important;
+    }
+}
+
+/* Mobile */
+@media (max-width: 550px) {
+    #association-stats {
+        padding: 35px 12px !important;
+    }
+
+    #association-stats .stats-container {
+        grid-template-columns: repeat(2, 1fr) !important;
+        gap: 28px 10px !important;
+    }
+
+    #association-stats .stat-icon {
+        font-size: 35px !important;
+        margin-bottom: 13px !important;
+    }
+
+    #association-stats .stat-number {
+        font-size: 36px !important;
+    }
+
+    #association-stats .stat-label {
+        font-size: 12px !important;
+    }
+}
+
+/* Reduce spacing between statistics */
+
+#association-stats .stats-container {
+    max-width: 1150px !important;
+    gap: 5px !important;
+}
+
+#association-stats .stat-item {
+    padding: 8px 2px !important;
+}
+
+#association-stats .stat-icon {
+    margin-bottom: 14px !important;
+}
+
+#association-stats .stat-number {
+    margin-bottom: 8px !important;
+    font-size: 46px !important;
+}
+
+#association-stats .stat-label {
+    font-size: 13px !important;
 }
